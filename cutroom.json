@@ -1,0 +1,147 @@
+{
+ "port": 47865,
+ "projects_root": "D:\\0ngoing Projects Drive\\Current Project Videos",
+ "ai_ops": "D:\\AI\\AI-OPS",
+ "python": "C:\\claude-gpu\\venv\\Scripts\\python.exe",
+ "hide_folders": [
+  "GPU Tests",
+  "Graphics Format Test",
+  "Local AI Test",
+  "TEST",
+  "egpu_work"
+ ],
+ "templates": {
+  "Transcribe only, I edit": {
+   "description": "Organize, transcribe and read your instructions, then stop. Use 'Fresh raw timeline' to edit it yourself in Resolve, and 'Compare' afterwards.",
+   "steps": [
+    "organize",
+    "publish-info",
+    "transcribe",
+    "project-plan"
+   ]
+  },
+  "AI proposal only (for comparing)": {
+   "description": "Everything the AI would do (cuts, b-roll plan, graphics) without building a timeline, so Compare can show where you and the AI differ.",
+   "steps": [
+    "broll",
+    "aroll-eval",
+    "cutlist",
+    "graphics-plan",
+    "render-graphics",
+    "broll-plan"
+   ]
+  },
+  "Product review (full edit)": {
+   "description": "Every step: prep, cut list, graphics, b-roll plan, Resolve timeline."
+  },
+  "Comparison video (full edit)": {
+   "description": "Same steps as a review for now; comparison rules come later."
+  },
+  "Prep only (no Resolve)": {
+   "description": "Everything except building the Resolve timeline.",
+   "steps": [
+    "organize",
+    "publish-info",
+    "transcribe",
+    "broll",
+    "aroll-eval",
+    "cutlist",
+    "graphics-plan",
+    "render-graphics",
+    "broll-plan"
+   ]
+  },
+  "Transcribe and cut list": {
+   "description": "Organize, transcribe, cut list with self-check.",
+   "steps": [
+    "organize",
+    "publish-info",
+    "transcribe",
+    "cutlist"
+   ]
+  }
+ },
+ "models": [
+  {
+   "id": "qwen4-iq4",
+   "name": "Qwen4 35B-A3B, 4-bit (IQ4_XS)",
+   "gguf": "D:\\AI\\LLMs\\gguf\\Qwen4-35B-A3B\\UD-IQ4_XS\\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf",
+   "size_gb": 32.0,
+   "description": "Best quality so far and the current default: on Air Dusters it matched your cuts best. Slow on the RTX 3060 because it's too big for the GPU and part of it runs on the CPU (about 12 s per frame; a 17-minute A-roll cut list takes about 12 minutes).",
+   "mmproj": "D:\\AI\\LLMs\\gguf\\Qwen4-35B-A3B\\mmproj-F16.gguf"
+  },
+  {
+   "id": "qwen4-iq1",
+   "name": "Qwen4 35B-A3B, 1-bit (IQ1_S)",
+   "gguf": "D:\\AI\\LLMs\\gguf\\Qwen4-35B-A3B\\UD-IQ1_S\\Qwen4-35B-A3B-UD-IQ1_S-00001-of-00002.gguf",
+   "size_gb": 21.3,
+   "description": "The same Qwen4 squeezed much smaller: loads faster, but it agreed less with your edits. Only for quick tests.",
+   "mmproj": "D:\\AI\\LLMs\\gguf\\Qwen4-35B-A3B\\mmproj-F16.gguf"
+  },
+  {
+   "id": "qwen35-4b-q8",
+   "name": "Qwen3.5 4B, 8-bit (Q8_0)",
+   "gguf": "D:\\AI\\LLMs\\gguf\\Qwen3.5-4B\\Qwen3.5-4B-Q8_0.gguf",
+   "mmproj": "D:\\AI\\LLMs\\gguf\\Qwen3.5-4B\\mmproj-F16.gguf",
+   "size_gb": 5.15,
+   "args": "",
+   "description": "The fast one, tested on muvori (Dec 16): b-roll index 6 min instead of 17, A-roll framing 1 min instead of 5. But less careful: it sometimes names a product when none is in view, counts a toy held near his face as 'showing the product', and calls all four corners free. Good for quick tests, not yet for real edits.",
+   "download": {
+    "base": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/main/",
+    "files": [
+     "mmproj-F16.gguf",
+     "Qwen3.5-4B-Q8_0.gguf"
+    ]
+   }
+  },
+  {
+   "id": "qwen35-9b-q5",
+   "name": "Qwen3.5 9B, 5-bit (Q5_K_M)",
+   "gguf": "D:\\AI\\LLMs\\gguf\\Qwen3.5-9B\\Qwen3.5-9B-Q5_K_M.gguf",
+   "mmproj": "D:\\AI\\LLMs\\gguf\\Qwen3.5-9B\\mmproj-F16.gguf",
+   "size_gb": 7.5,
+   "args": "",
+   "description": "Tested on muvori (Dec 16): about as fast as the 4B (b-roll index 6 min instead of 17, A-roll framing 1 min instead of 5), but no more accurate: it often answers with the brand instead of the product name, and marks almost half the A-roll as 'showing the product'. Not recommended yet.",
+   "download": {
+    "base": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/main/",
+    "files": [
+     "mmproj-F16.gguf",
+     "Qwen3.5-9B-Q5_K_M.gguf"
+    ]
+   }
+  },
+  {
+   "id": "qwen3vl-8b-q4",
+   "name": "Qwen3-VL 8B Instruct, 4-bit (Q4_K_M)",
+   "gguf": "D:\\AI\\LLMs\\gguf\\Qwen3-VL-8B\\Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+   "mmproj": "D:\\AI\\LLMs\\gguf\\Qwen3-VL-8B\\mmproj-Qwen3VL-8B-Instruct-F16.gguf",
+   "size_gb": 6.2,
+   "args": "",
+   "description": "Backup: an older vision model from Qwen (Oct 2025) that many tools have tested. Fits entirely on the GPU (about 7 GB in use). Try it if the Qwen3.5 models give odd answers about images.",
+   "download": {
+    "base": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct-GGUF/resolve/main/",
+    "files": [
+     "mmproj-Qwen3VL-8B-Instruct-F16.gguf",
+     "Qwen3VL-8B-Instruct-Q4_K_M.gguf"
+    ]
+   }
+  },
+  {
+   "id": "gemma4-e4b-q6",
+   "name": "Gemma 4 E4B, 6-bit (Q6_K)",
+   "gguf": "D:\\AI\\LLMs\\gguf\\Gemma-4-E4B\\gemma-4-E4B-it-Q6_K.gguf",
+   "mmproj": "D:\\AI\\LLMs\\gguf\\Gemma-4-E4B\\mmproj-F16.gguf",
+   "size_gb": 8.1,
+   "args": "",
+   "description": "Google's small multimodal model (about 4.5B working parameters). A different family from Qwen, so it makes different mistakes: worth comparing with Qwen3.5 on product names and 'showing the product'. Fits entirely on the GPU (about 9 GB in use). Not yet checked against your edits.",
+   "download": {
+    "base": "https://huggingface.co/unsloth/gemma-4-e4b-it-GGUF/resolve/main/",
+    "files": [
+     "mmproj-F16.gguf",
+     "gemma-4-E4B-it-Q6_K.gguf"
+    ]
+   }
+  }
+ ],
+ "default_model": "qwen4-iq4"
+}
