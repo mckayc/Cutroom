@@ -1,0 +1,27 @@
+{
+  "destination": "McKay C - Podcast",
+  "color": "#f59e0b",
+  "steps": [
+    "organize",
+    "transcribe",
+    "publish-info",
+    "project-plan",
+    "cutlist",
+    "graphics-plan",
+    "graphics-approval",
+    "render-graphics",
+    "resolve-build",
+    "mckay-edit",
+    "export-project",
+    "export-video",
+    "transcribe-final",
+    "publish-final",
+    "learn-edit",
+    "compare-edit"
+  ],
+  "defaults": {
+    "graphics_style": "editorial",
+    "orientation": "landscape",
+    "engine": "local"
+  }
+}

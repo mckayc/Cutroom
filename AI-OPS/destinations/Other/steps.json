@@ -1,0 +1,31 @@
+{
+  "destination": "Other",
+  "color": "#e5e7eb",
+  "steps": [
+    "organize",
+    "transcribe",
+    "broll",
+    "aroll-eval",
+    "publish-info",
+    "project-plan",
+    "cutlist",
+    "graphics-plan",
+    "graphics-approval",
+    "render-graphics",
+    "broll-plan",
+    "resolve-build",
+    "claude-review",
+    "mckay-edit",
+    "export-project",
+    "export-video",
+    "transcribe-final",
+    "publish-final",
+    "learn-edit",
+    "compare-edit"
+  ],
+  "defaults": {
+    "graphics_style": "editorial",
+    "orientation": "landscape",
+    "engine": "local"
+  }
+}

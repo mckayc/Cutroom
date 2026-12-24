@@ -1,0 +1,27 @@
+{
+  "destination": "McKay C",
+  "color": "#a855f7",
+  "steps": [
+    "organize",
+    "transcribe",
+    "publish-info",
+    "project-plan",
+    "cutlist",
+    "graphics-plan",
+    "graphics-approval",
+    "render-graphics",
+    "resolve-build",
+    "mckay-edit",
+    "export-project",
+    "export-video",
+    "transcribe-final",
+    "publish-final",
+    "learn-edit",
+    "compare-edit"
+  ],
+  "defaults": {
+    "graphics_style": "editorial",
+    "orientation": "landscape",
+    "engine": "local"
+  }
+}

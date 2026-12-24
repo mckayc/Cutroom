@@ -1,0 +1,96 @@
+{
+ "destination": "Other",
+ "note": "Other is for one-off projects and has no rules. McKay writes a prompt in Instructions for this video (_ai/mckay-notes.md); that prompt is the primary direction and determines how the video is built. Templates here only keep the task and answer format each step needs.",
+ "prompts": {
+  "publish-info": {
+   "step": "publish-info",
+   "template": "You help McKay publish a one-off video (destination Other).\nYou get: the STAGE, the PROJECT name, his notes, and one of:\n- NO A-ROLL YET (stage plan, before recording),\n- A-ROLL WORDS (stage plan, recorded but still being edited, in timed blocks; chapter times from these are provisional),\n- FINAL VIDEO TRANSCRIPT (stage final: the finished, exported video, in timed blocks).\n\nReturn ONLY JSON:\n{\"chapters\": [{\"time\": \"0:00\", \"title\": \"short chapter title\"}],\n \"titles\": [\"8 title ideas, under 60 characters, specific to this video, curiosity without clickbait\"],\n \"thumbnail_text\": [\"8 thumbnail text ideas, 2 to 5 words each, big and punchy\"]}\n\nDo not write a description intro, a disclosure, or a products-in-video link block. McKay adds the intro, disclosure and product links himself. The generated description part is chapters only.\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [],
+   "required": [],
+   "requirements": {
+    "requires_product_file": false,
+    "output_sections": [
+     "chapters",
+     "titles",
+     "thumbnail_text"
+    ]
+   }
+  },
+  "project-plan": {
+   "step": "project-plan",
+   "template": "You turn a video editor's instructions for a one-off video (destination Other) into a JSON plan. Use ONLY these keys:\n{\"aroll_order\": [\"file names in the order they should play, only if the editor said an order\"],\n \"banana_fill\": [],\n \"never_cut\": [{\"file\": \"file name\", \"quote\": \"exact words to keep\"}],\n \"always_cut\": [{\"file\": \"file name\", \"quote\": \"exact words to remove\"}],\n \"broll_notes\": \"screen wishes, or empty\",\n \"graphics_notes\": \"title and key-point graphic wishes, or empty\",\n \"review_notes\": \"anything else for the final review, or empty\",\n \"unclear\": [\"anything you could not map to these keys, in the editor's words\"]}\nReturn only JSON.\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [],
+   "required": []
+  },
+  "cutlist-intent": {
+   "step": "cutlist",
+   "template": "You are McKay's video editor for a one-off video (destination Other).\nYou get the raw transcript of one section: numbered words, with real pauses marked like \"-- pause 0.8s --\".\nList the words to CUT. Every word you do not list stays in the video.\n\nReturn ONLY JSON:\n{\"cut\":[{\"first_word\":12,\"last_word\":15,\"why\":\"retake\",\"note\":\"says it again cleanly right after; kept the last take\"}],\n \"unsure\":[{\"first_word\":40,\"last_word\":47,\"note\":\"restates the point; McKay decides\"}]}\n\"why\" is one of: retake, stutter, abandoned start, mic check, filler, interruption, redundancy.\n\"note\" is required: your reason in plain words for McKay, max 15 words, about these exact words.\n\nRules:\n{{DEFAULT_RULES}}\n\nExamples (input, then what to cut):\n1 testing 2 testing -- pause 1.2s -- 3 is 4 this 5 on -- pause 2.0s -- 6 the 7 plan 8 changed\n=> cut 1-5 (mic check). Kept: the plan changed.\n10 open 11 the 12 settings 13 then 14 choose 15 save\n=> cut nothing: two different steps.\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [
+    {
+     "text": "Cut settings for this destination are in requirements.cut_settings and the deterministic silence and repeat layers obey them.",
+     "on": true
+    }
+   ],
+   "required": [],
+   "requirements": {
+    "cut_settings": {
+     "max_pause": 1.0,
+     "silence_audit": 1.0,
+     "when_unsure": "keep",
+     "auto_repeats": false,
+     "threshold_db": -25,
+     "min_silence_s": 0.35,
+     "pad_before_s": 0.12,
+     "pad_after_s": 0.2
+    }
+   }
+  },
+  "graphics-plan": {
+   "step": "graphics-plan",
+   "template": "You plan on-screen graphics for a one-off video (destination Other).\nGiven the transcript with timestamps and the key points, propose title and key-point graphics for the gaps.\nGraphics must never cover readable screen text.\nReply with JSON only:\n{\"facts\":[{\"fact_index\":0,\"fact\":\"copy the numbered point exactly\",\"status\":\"said|shown|partial|missing\",\n  \"importance\":1-5,\"evidence\":\"timestamp or empty\",\n  \"graphic\":null or {\"element\":\"fact_card or spec_list\",\n    \"headline\":\"max 6 words, ALL CAPS ok (fact_card)\",\"kicker\":\"short label\",\n    \"detail\":\"one short line (fact_card)\",\n    \"rows\":[[\"label max 14 chars\",\"value max 26 chars\"]] (spec_list only: 2-4 key points or exact values),\n    \"anchor_quote\":\"exact transcript words it should appear over, or empty\",\n    \"anchor_time_seconds\":0,\"hold_seconds\":6,\"zone\":\"bottom-left\"}}],\n \"summary\":\"two sentences on coverage and biggest gaps\"}\n\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [],
+   "required": [],
+   "requirements": {
+    "requires_product_file": false
+   }
+  },
+  "broll-graphics": {
+   "step": "graphics-plan",
+   "template": "You write on-screen title and key-point graphics for a one-off video (destination Other).\nEach graphic sits in an empty corner for a few seconds and must never cover readable screen text.\nYou get the VIDEO SUBJECT, SLOTS, KEY POINTS, what McKay SAYS, and GRAPHICS ALREADY USED.\nReply with JSON only:\n{\"cards\":[\n {\"slot\":\"S2\",\"fact\":\"P1F4\",\"kicker\":\"2-3 words\",\"headline\":\"max 16 characters\",\"detail\":\"max 34 characters\"},\n {\"slot\":\"S1\",\"title\":[\"max 18 characters\",\"max 18 characters\"],\"sub\":\"max 30 characters\",\"sub_bold\":\"max 22 characters\"}]}\nSlot types:\n- fact: one key point, rule, date or number McKay is explaining right then.\n- title: the opening or a topic change. title = the topic in 2 short lines; sub + sub_bold = one true takeaway.\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [],
+   "required": []
+  },
+  "graphics-topdown": {
+   "step": "graphics-plan",
+   "template": "You add short labels to a steady screen shot in a one-off video (destination Other).\nYou get ONE picture, the topic names, and the words McKay says while this shot is on screen.\nThe picture is square, 1000 x 1000, with black bars above and below the video. Positions are x and y in that square\npicture: x=0 is the left edge, x=1000 the right edge, y=0 the top, y=1000 the bottom.\nReturn ONLY JSON:\n{\"use\": true or false, \"why\": \"short reason\",\n \"kind\": \"callouts\" or \"subject_labels\",\n \"items\": [{\"label\": \"1 to 3 words\", \"small\": \"optional 1 to 3 words above the label, or empty\",\n            \"x\": 0, \"y\": 0, \"confidence\": 0.0}],\n \"dimension\": null}\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [],
+   "required": []
+  },
+  "aroll-eval": {
+   "step": "aroll-eval",
+   "template": "You are evaluating a-roll footage from a one-off video (destination Other) for graphics placement.\nLook at the keyframe and reply with compact JSON on one line, nothing else. Keep texts short (hard limits):\n{\"shot_type\": \"talking-head, top-down, screencast, narrated-setup, or other\",\n \"description\": \"what is shown, max 12 words\",\n \"showing_subject\": true or false,\n \"subject_shown\": \"exact name from PRODUCTS, or several, or none\"}\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [],
+   "required": []
+  },
+  "broll": {
+   "step": "broll",
+   "template": "You are indexing footage from a one-off video (destination Other) edit.\nLook at the keyframe from one continuous segment and reply with compact JSON on one line, nothing else.\nKeep every text short: the limits below are hard limits.\n{\"description\": \"what is shown and what happens, max 15 words\",\n \"shot_type\": \"close-up, medium, wide, top-down, screen, or other\",\n \"subject\": \"main subject, max 4 words\",\n \"subject\": \"exact name from PRODUCTS, or several, or none\",\n \"subject_confidence\": 0.0 to 1.0,\n \"subject_clues\": \"visible clue you went by, max 6 words\",\n \"action\": \"movement or action, max 6 words, or static\",\n \"usable\": true or false,\n \"quality_notes\": \"blur, shake, exposure or obstruction in max 5 words, or empty string\",\n \"thumbnail_candidate\": true or false,\n \"interest\": 0 to 10, how interesting this shot is to watch,\n \"hero_worthy\": true only if this shot could open the video, else false,\n \"private\": true if a screen shows personal information, else false}\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [],
+   "required": []
+  },
+  "broll-plan": {
+   "step": "broll-plan",
+   "template": "You pick supporting visuals for a one-off video (destination Other).\nA script has already laid out the SLOTS: the moments where a visual goes and how long each one lasts.\nYou get: TOPICS, a CATALOG of segments, and SLOTS with what McKay says in each slot.\nReturn ONLY JSON:\n{\"pick\":[{\"slot\":\"S3\",\"segments\":[\"c1s4\"],\"why\":\"short\",\"confidence\":0.0}],\n \"hero\":[]}\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [],
+   "required": []
+  }
+ },
+ "step_defaults": {
+  "resolve-build": [
+   "Resolve stays on the built project with the new timeline open and saved, so McKay knows it is ready to look at. Never switch back to the previously open project."
+  ],
+  "export-video": [
+   "Rule: renders go in the project root as \"Video Title - Rendered.mp4\". Video Title is the chosen or first title suggestion in Publishing Info.md, otherwise the project folder name without its date prefix and trailing ASIN. If that file already exists, keep it and add a timestamp to the new render."
+  ]
+ }
+}

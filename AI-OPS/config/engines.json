@@ -1,0 +1,99 @@
+{
+  "_note": "Which engine runs each step. 'local' = the AI-OPS script (+ local Qwen where the step uses AI). 'claude' = the local step first, then Claude Code (on McKay's PC, his Claude plan) reviews and improves the same output files. McKay's own picks live in engine-choices.json and survive resets; Cutroom's 'Reset all to defaults' clears them. 'muse' = the local step first, then Muse (McKay's agent, over SSH) reviews the same output files from a job in inbox/muse-jobs. Runs with Muse steps start from chat: Cutroom copies paste text, McKay pastes it to Muse.",
+  "steps": {
+    "publish-info": {
+      "options": [
+        "local",
+        "claude",
+        "muse"
+      ],
+      "recommended": "local",
+      "why": "Runs often and local copy is good. Pick Claude when you are about to publish and want sharper titles and thumbnail text.",
+      "outputs": [
+        "Publishing Info.md"
+      ],
+      "claude_task": "Review and improve 'Publishing Info.md' in the project folder. Read the product files, McKay's notes and the A-roll script (_ai/aligned or _ai/transcripts, and _ai/cut-list.json) the same way playbooks/publishing/PLAYBOOK.md describes. Improve the titles, thumbnail text, keywords and outline so they are specific, honest and SEO friendly; check every fact against the product files; fix chapters only if they are wrong. Never add a description intro, a disclosure, or a products-in-video link block: McKay adds those himself, and the generated description part is chapters only. Remove any such block if an older file has one. Keep the section headings, keep '## My notes' and an existing '## Outline' exactly as they are.",
+      "muse_task": "Review and improve 'Publishing Info.md' in the project folder. Read the product files, McKay's notes and the A-roll script (_ai/aligned or _ai/transcripts, and _ai/cut-list.json) the same way playbooks/publishing/PLAYBOOK.md describes. Improve the titles, thumbnail text, keywords and outline so they are specific, honest and SEO friendly; check every fact against the product files; fix chapters only if they are wrong. Never add a description intro, a disclosure, or a products-in-video link block: McKay adds those himself, and the generated description part is chapters only. Remove any such block if an older file has one. Keep the section headings, keep '## My notes' and an existing '## Outline' exactly as they are."
+    },
+    "project-plan": {
+      "options": [
+        "local",
+        "claude",
+        "muse"
+      ],
+      "recommended": "local",
+      "why": "Short notes into a small plan: local handles it.",
+      "outputs": [
+        "_ai/project-plan.json"
+      ],
+      "claude_task": "Check _ai/project-plan.json against McKay's notes in _ai/mckay-notes.md and the A-roll files. Fix anything the local AI misunderstood (A-roll order, banana fills, b-roll and graphics wishes). Keep the JSON keys exactly as they are. McKay's standing rules in config/directions.json are instructions too: a plan that follows them is correct even when _ai/mckay-notes.md is empty. Never remove an A-roll order or banana fill that a standing rule requires.",
+      "muse_task": "Check _ai/project-plan.json against McKay's notes in _ai/mckay-notes.md and the A-roll files. Fix anything the local AI misunderstood (A-roll order, banana fills, b-roll and graphics wishes). Keep the JSON keys exactly as they are. McKay's standing rules in config/directions.json are instructions too: a plan that follows them is correct even when _ai/mckay-notes.md is empty. Never remove an A-roll order or banana fill that a standing rule requires."
+    },
+    "broll": {
+      "options": [
+        "local",
+        "claude"
+      ],
+      "recommended": "local",
+      "why": "Indexing looks at many frames: local vision is free; Claude would use a lot of your plan.",
+      "outputs": [
+        "_ai/broll-index.json"
+      ],
+      "claude_task": "Review _ai/broll-index.json. Look at a few frames (ffmpeg) only where descriptions are vague, low-confidence or name products that are not in the product files. Correct descriptions and product names. Keep the JSON structure."
+    },
+    "aroll-eval": {
+      "options": [
+        "local",
+        "claude"
+      ],
+      "recommended": "local",
+      "why": "Framing barely changes between shots: local is enough.",
+      "outputs": [
+        "_ai/aroll-index.json"
+      ],
+      "claude_task": "Review _ai/aroll-index.json (A-roll framing and free zones for graphics). Check one frame per file with ffmpeg and fix the free zones if they cover McKay's face. Keep the JSON structure."
+    },
+    "cutlist": {
+      "options": [
+        "local",
+        "claude",
+        "muse"
+      ],
+      "recommended": "local",
+      "why": "The audio-first + intent cut list was tested against your edits. Pick Claude for an extra review pass on an important video.",
+      "outputs": [
+        "_ai/cut-list.json"
+      ],
+      "claude_task": "Review _ai/cut-list.json against the aligned words (_ai/aligned) and the flags in the cut list. Resolve every flag: cut or keep, with a reason. McKay's rules: keep the last take, cut mic checks, abandoned starts, stutters, retakes, and redundancy (same information said again, cut the earlier version even if it is a complete sentence). Never remove distinct information: a feature, spec, measurement, limitation, example, or demo step not said elsewhere. One complete sponsor disclosure always stays. Never change timing rules. Fix wrong removals or misses ONLY with the cut list's own edit function: python -c \"import sys; sys.path.insert(0, r'D:\\AI\\AI-OPS\\playbooks\\aroll-transcript\\scripts'); import cutlist; from pathlib import Path; cutlist.edit_keep(Path(r'<project>'), '<source_file>', <start>, <end>, 'keep' or 'cut', '<why>', by='Claude')\". List every change you made. Also read the closing verdict script as prose and check it for grammar after the cuts (broken sentences, missing words, agreement). Check the sponsor disclosure is present exactly once, complete, and early in the video.",
+      "muse_task": "Review _ai/cut-list.json against the aligned words (_ai/aligned) and the flags in the cut list. Resolve every flag: cut or keep, with a reason. McKay's rules: keep the last take, cut mic checks, abandoned starts, stutters, retakes, and redundancy (same information said again, cut the earlier version even if it is a complete sentence). Never remove distinct information: a feature, spec, measurement, limitation, example, or demo step not said elsewhere. One complete sponsor disclosure always stays. Never change timing rules. Fix wrong removals or misses ONLY with the cut list's own edit function: python -c \"import sys; sys.path.insert(0, r'D:\\AI\\AI-OPS\\playbooks\\aroll-transcript\\scripts'); import cutlist; from pathlib import Path; cutlist.edit_keep(Path(r'<project>'), '<source_file>', <start>, <end>, 'keep' or 'cut', '<why>', by='Muse')\". List every change you made. Also read the closing verdict script as prose and check it for grammar after the cuts (broken sentences, missing words, agreement). Check the sponsor disclosure is present exactly once, complete, and early in the video."
+    },
+    "graphics-plan": {
+      "options": [
+        "local",
+        "claude",
+        "muse"
+      ],
+      "recommended": "claude",
+      "why": "Graphics need taste and fact checking: Claude's graphics plans have been stronger. Small input, so it costs little of your plan.",
+      "outputs": [
+        "_ai/graphics-plan.json"
+      ],
+      "claude_task": "Review and improve _ai/graphics-plan.json using the product files, the A-roll script and playbooks/video-prep/PLAYBOOK.md. Pick the moments where a graphic helps the viewer (specs he talks about, comparisons, warnings, tips), make the text short and correct, remove weak or duplicate graphics, no prices. Keep the JSON structure the render step reads. Verify every claim on a card against the transcript and the product facts; remove any claim taken from a listing that cannot be verified that way.",
+      "muse_task": "Review and improve _ai/graphics-plan.json using the product files, the A-roll script and playbooks/video-prep/PLAYBOOK.md. Pick the moments where a graphic helps the viewer (specs he talks about, comparisons, warnings, tips), make the text short and correct, remove weak or duplicate graphics, no prices. Keep the JSON structure the render step reads. Verify every claim on a card against the transcript and the product facts; remove any claim taken from a listing that cannot be verified that way."
+    },
+    "broll-plan": {
+      "options": [
+        "local",
+        "claude",
+        "muse"
+      ],
+      "recommended": "local",
+      "why": "The rhythm rules (cover every cut, 5-8 s b-roll, 1-2 s face) are enforced by a script; local matching is good enough.",
+      "outputs": [
+        "_ai/broll-plan.json"
+      ],
+      "claude_task": "Review _ai/broll-plan.json: does each shot match what McKay is saying (product he names, action he describes)? Swap weak matches for better segments from _ai/broll-index.json. Keep the rhythm rules in playbooks/broll-plan/PLAYBOOK.md (cover every cut, 5-8 s b-roll, 1-2 s face) and the JSON structure.",
+      "muse_task": "Review _ai/broll-plan.json: does each shot match what McKay is saying (product he names, action he describes)? Swap weak matches for better segments from _ai/broll-index.json. Keep the rhythm rules in playbooks/broll-plan/PLAYBOOK.md (cover every cut, 5-8 s b-roll, 1-2 s face) and the JSON structure."
+    }
+  }
+}

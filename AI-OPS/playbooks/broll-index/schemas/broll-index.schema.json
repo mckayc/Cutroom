@@ -1,0 +1,108 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "broll-index",
+  "type": "object",
+  "required": [
+    "project",
+    "generated_at",
+    "model",
+    "prompt_version",
+    "clips"
+  ],
+  "properties": {
+    "project": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "prompt_version": {
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "quick",
+        "deep"
+      ]
+    },
+    "clips": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_file",
+          "segments"
+        ],
+        "properties": {
+          "source_file": {
+            "type": "string"
+          },
+          "duration_seconds": {
+            "type": "number"
+          },
+          "segments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "start",
+                "end",
+                "description",
+                "confidence"
+              ],
+              "properties": {
+                "start": {
+                  "type": "string",
+                  "description": "HH:MM:SS in source clip"
+                },
+                "end": {
+                  "type": "string"
+                },
+                "role": {
+                  "enum": [
+                    "broll",
+                    "narrated",
+                    "both"
+                  ]
+                },
+                "description": {
+                  "type": "string"
+                },
+                "shot_type": {
+                  "type": "string"
+                },
+                "product_visible": {
+                  "type": "boolean"
+                },
+                "quality_issues": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "thumbnail_potential": {
+                  "enum": [
+                    "high",
+                    "medium",
+                    "low"
+                  ]
+                },
+                "confidence": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "needs_review": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

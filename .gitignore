@@ -1,6 +1,77 @@
-__pycache__/
+# One repo for Cutroom + AI-OPS, rooted at D:\AI.
+# Only these two folders (plus this file and the root README) are in git.
+# Everything else in D:\AI stays out: models, llama.cpp, ffmpeg, experiments.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/Cutroom/
+!/AI-OPS/
+
+# Backups, caches, logs, local state
+**/*.bak
+**/*.bak-*
+**/__pycache__/
 *.pyc
-*.bak
 *.log
-*.lnk
-queue.json
+*.pid
+*.wtest
+
+# Secrets and credentials, anywhere
+.env
+.env.*
+*secret*
+*credential*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Models and model weights
+**/*.gguf
+**/*.safetensors
+**/*.onnx
+**/*.pt
+**/*.pth
+**/*.bin
+
+# Footage, renders and media
+**/*.mp4
+**/*.mov
+**/*.mkv
+**/*.m4v
+**/*.wav
+**/*.mp3
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.gif
+**/*.webp
+**/*.ico
+
+# Fonts and archives (restored locally, see README)
+**/*.woff2
+**/*.ttf
+**/*.otf
+**/*.tar
+**/*.zip
+
+# Cutroom local config and runtime
+Cutroom/cutroom.json
+Cutroom/queue.json
+Cutroom/chrome-profile/
+Cutroom/brollx-stills/
+Cutroom/graphics3-frames/
+Cutroom/*.lnk
+Cutroom/analyze_audio_test*.py
+Cutroom/build_audio_test*.py
+Cutroom/fix_audio_test.py
+Cutroom/audio-level-test-*
+
+# AI-OPS runtime: job state, inbox, logs, learning data
+AI-OPS/inbox/
+AI-OPS/jobs/
+AI-OPS/logs/
+AI-OPS/learning/*
+!AI-OPS/learning/README.md
+AI-OPS/toolkit/_archive/

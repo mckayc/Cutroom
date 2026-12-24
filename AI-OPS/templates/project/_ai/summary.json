@@ -1,0 +1,9 @@
+{
+  "project": "",
+  "last_run": "",
+  "ran": [],
+  "produced": [],
+  "failed": [],
+  "needs_attention": [],
+  "notes": "Every prep job updates this file. It is the only file a directing AI must read to report status."
+}

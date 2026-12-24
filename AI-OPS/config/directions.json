@@ -1,0 +1,1787 @@
+{
+    "prompts":  {
+                    "cutlist-intent":  {
+                                           "off":  [
+
+                                                   ],
+                                           "edits":  {
+
+                                                     },
+                                           "mine":  [
+                                                        {
+                                                            "id":  "mad330e",
+                                                            "text":  "Remove incomplete sentence attempts when the speaker immediately restarts the sentence and delivers a complete version. Preserve any distinct information from the abandoned attempt if it is not repeated in the completed version.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mad330e-8590",
+                                                            "text":  "Remove incomplete sentence attempts when the speaker immediately restarts the sentence and delivers a complete version. Preserve any distinct information from the abandoned attempt if it is not repeated in the completed version.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mad330e-c6a8",
+                                                            "text":  "Remove incomplete sentence attempts when the speaker immediately restarts the sentence and delivers a complete version. Preserve any distinct information from the abandoned attempt if it is not repeated in the completed version.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mad330e-1f75",
+                                                            "text":  "Remove incomplete sentence attempts when the speaker immediately restarts the sentence and delivers a complete version. Preserve any distinct information from the abandoned attempt if it is not repeated in the completed version.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "ma3d0f6",
+                                                            "text":  "When multiple attempts at expressing the same thought occur consecutively, keep the most complete and fluent version. Remove earlier attempts only when they genuinely repeat the same information; preserve any distinct information that the earlier attempts contribute.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "ma3d0f6-8590",
+                                                            "text":  "When multiple attempts at expressing the same thought occur consecutively, keep the most complete and fluent version. Remove earlier attempts only when they genuinely repeat the same information; preserve any distinct information that the earlier attempts contribute.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "ma3d0f6-c6a8",
+                                                            "text":  "When multiple attempts at expressing the same thought occur consecutively, keep the most complete and fluent version. Remove earlier attempts only when they genuinely repeat the same information; preserve any distinct information that the earlier attempts contribute.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "ma3d0f6-1f75",
+                                                            "text":  "When multiple attempts at expressing the same thought occur consecutively, keep the most complete and fluent version. Remove earlier attempts only when they genuinely repeat the same information; preserve any distinct information that the earlier attempts contribute.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mbfa3da",
+                                                            "text":  "Remove accidentally repeated words, especially when the same word is spoken twice consecutively with an unnatural pause, hesitation, or restart between repetitions. Preserve intentional repetition used for emphasis or natural expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mbfa3da-8590",
+                                                            "text":  "Remove accidentally repeated words, especially when the same word is spoken twice consecutively with an unnatural pause, hesitation, or restart between repetitions. Preserve intentional repetition used for emphasis or natural expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mbfa3da-c6a8",
+                                                            "text":  "Remove accidentally repeated words, especially when the same word is spoken twice consecutively with an unnatural pause, hesitation, or restart between repetitions. Preserve intentional repetition used for emphasis or natural expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mbfa3da-1f75",
+                                                            "text":  "Remove accidentally repeated words, especially when the same word is spoken twice consecutively with an unnatural pause, hesitation, or restart between repetitions. Preserve intentional repetition used for emphasis or natural expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m24bbf7",
+                                                            "text":  "Remove duplicated words at sentence boundaries, such as \"make, make sense\" or \"use, use this,\" when the duplication is an accidental speech repetition.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m24bbf7-8590",
+                                                            "text":  "Remove duplicated words at sentence boundaries, such as \"make, make sense\" or \"use, use this,\" when the duplication is an accidental speech repetition.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m24bbf7-c6a8",
+                                                            "text":  "Remove duplicated words at sentence boundaries, such as \"make, make sense\" or \"use, use this,\" when the duplication is an accidental speech repetition.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m24bbf7-1f75",
+                                                            "text":  "Remove duplicated words at sentence boundaries, such as \"make, make sense\" or \"use, use this,\" when the duplication is an accidental speech repetition.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mcbf56f",
+                                                            "text":  "Remove repeated phrases when the speaker starts saying something, interrupts themselves, and restarts the same thought. Keep the clearest version while preserving any distinct information that is not repeated.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mcbf56f-8590",
+                                                            "text":  "Remove repeated phrases when the speaker starts saying something, interrupts themselves, and restarts the same thought. Keep the clearest version while preserving any distinct information that is not repeated.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mcbf56f-c6a8",
+                                                            "text":  "Remove repeated phrases when the speaker starts saying something, interrupts themselves, and restarts the same thought. Keep the clearest version while preserving any distinct information that is not repeated.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mcbf56f-1f75",
+                                                            "text":  "Remove repeated phrases when the speaker starts saying something, interrupts themselves, and restarts the same thought. Keep the clearest version while preserving any distinct information that is not repeated.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m49ef16",
+                                                            "text":  "Remove unnecessary filler words such as \"um,\" \"uh,\" and similar verbal hesitations when they don\u0027t contribute to the natural flow of the sentence. Preserve conversational words that express a genuine reaction, opinion, transition, or qualification.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m49ef16-8590",
+                                                            "text":  "Remove unnecessary filler words such as \"um,\" \"uh,\" and similar verbal hesitations when they don\u0027t contribute to the natural flow of the sentence. Preserve conversational words that express a genuine reaction, opinion, transition, or qualification.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m49ef16-c6a8",
+                                                            "text":  "Remove unnecessary filler words such as \"um,\" \"uh,\" and similar verbal hesitations when they don\u0027t contribute to the natural flow of the sentence. Preserve conversational words that express a genuine reaction, opinion, transition, or qualification.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m49ef16-1f75",
+                                                            "text":  "Remove unnecessary filler words such as \"um,\" \"uh,\" and similar verbal hesitations when they don\u0027t contribute to the natural flow of the sentence. Preserve conversational words that express a genuine reaction, opinion, transition, or qualification.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m462254",
+                                                            "text":  "Remove stuttering and partial words when the speaker abandons a word and immediately attempts to say it again correctly. Do not remove a word that is part of an intentional sound, demonstration, or expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m462254-8590",
+                                                            "text":  "Remove stuttering and partial words when the speaker abandons a word and immediately attempts to say it again correctly. Do not remove a word that is part of an intentional sound, demonstration, or expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m462254-c6a8",
+                                                            "text":  "Remove stuttering and partial words when the speaker abandons a word and immediately attempts to say it again correctly. Do not remove a word that is part of an intentional sound, demonstration, or expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m462254-1f75",
+                                                            "text":  "Remove stuttering and partial words when the speaker abandons a word and immediately attempts to say it again correctly. Do not remove a word that is part of an intentional sound, demonstration, or expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mf0289c",
+                                                            "text":  "Remove redundant introductory phrases when the speaker restarts the same sentence, keeping the version that leads into the complete thought. Do not remove introductory wording that provides useful context or distinct information.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mf0289c-8590",
+                                                            "text":  "Remove redundant introductory phrases when the speaker restarts the same sentence, keeping the version that leads into the complete thought. Do not remove introductory wording that provides useful context or distinct information.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mf0289c-c6a8",
+                                                            "text":  "Remove redundant introductory phrases when the speaker restarts the same sentence, keeping the version that leads into the complete thought. Do not remove introductory wording that provides useful context or distinct information.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mf0289c-1f75",
+                                                            "text":  "Remove redundant introductory phrases when the speaker restarts the same sentence, keeping the version that leads into the complete thought. Do not remove introductory wording that provides useful context or distinct information.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "me8ca07",
+                                                            "text":  "When the speaker repeats a sentence or substantially repeats its meaning immediately afterward, keep the clearest and most complete version. Do not remove a complete sentence simply because the next sentence discusses a related subject or uses similar wording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "me8ca07-8590",
+                                                            "text":  "When the speaker repeats a sentence or substantially repeats its meaning immediately afterward, keep the clearest and most complete version. Do not remove a complete sentence simply because the next sentence discusses a related subject or uses similar wording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "me8ca07-c6a8",
+                                                            "text":  "When the speaker repeats a sentence or substantially repeats its meaning immediately afterward, keep the clearest and most complete version. Do not remove a complete sentence simply because the next sentence discusses a related subject or uses similar wording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "me8ca07-1f75",
+                                                            "text":  "When the speaker repeats a sentence or substantially repeats its meaning immediately afterward, keep the clearest and most complete version. Do not remove a complete sentence simply because the next sentence discusses a related subject or uses similar wording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m1dca1b",
+                                                            "text":  "Remove repeated words or phrases caused by the speaker losing their train of thought and trying to resume the sentence. Preserve any distinct information from the earlier attempt that is not included in the resumed sentence.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m1dca1b-8590",
+                                                            "text":  "Remove repeated words or phrases caused by the speaker losing their train of thought and trying to resume the sentence. Preserve any distinct information from the earlier attempt that is not included in the resumed sentence.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m1dca1b-c6a8",
+                                                            "text":  "Remove repeated words or phrases caused by the speaker losing their train of thought and trying to resume the sentence. Preserve any distinct information from the earlier attempt that is not included in the resumed sentence.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m1dca1b-1f75",
+                                                            "text":  "Remove repeated words or phrases caused by the speaker losing their train of thought and trying to resume the sentence. Preserve any distinct information from the earlier attempt that is not included in the resumed sentence.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m47872f",
+                                                            "text":  "Preserve intentional repetition used for emphasis, clarification, or natural conversational expression; only remove repetition that appears accidental.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m47872f-8590",
+                                                            "text":  "Preserve intentional repetition used for emphasis, clarification, or natural conversational expression; only remove repetition that appears accidental.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m47872f-c6a8",
+                                                            "text":  "Preserve intentional repetition used for emphasis, clarification, or natural conversational expression; only remove repetition that appears accidental.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m47872f-1f75",
+                                                            "text":  "Preserve intentional repetition used for emphasis, clarification, or natural conversational expression; only remove repetition that appears accidental.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m4ba7d3",
+                                                            "text":  "Use the timing and proximity of repeated words and phrases to distinguish accidental stuttering from intentional emphasis or repetition. Also consider the meaning and context, not timing alone.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m4ba7d3-8590",
+                                                            "text":  "Use the timing and proximity of repeated words and phrases to distinguish accidental stuttering from intentional emphasis or repetition. Also consider the meaning and context, not timing alone.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m4ba7d3-c6a8",
+                                                            "text":  "Use the timing and proximity of repeated words and phrases to distinguish accidental stuttering from intentional emphasis or repetition. Also consider the meaning and context, not timing alone.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m4ba7d3-1f75",
+                                                            "text":  "Use the timing and proximity of repeated words and phrases to distinguish accidental stuttering from intentional emphasis or repetition. Also consider the meaning and context, not timing alone.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m3198bb",
+                                                            "text":  "When removing a portion of speech, check the words immediately before and after the proposed cut. Retain enough surrounding words to ensure the remaining audio forms a grammatical, understandable, and natural sentence. Never leave broken phrases or missing words that are needed to complete an expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m3198bb-8590",
+                                                            "text":  "When removing a portion of speech, check the words immediately before and after the proposed cut. Retain enough surrounding words to ensure the remaining audio forms a grammatical, understandable, and natural sentence. Never leave broken phrases or missing words that are needed to complete an expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m3198bb-c6a8",
+                                                            "text":  "When removing a portion of speech, check the words immediately before and after the proposed cut. Retain enough surrounding words to ensure the remaining audio forms a grammatical, understandable, and natural sentence. Never leave broken phrases or missing words that are needed to complete an expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m3198bb-1f75",
+                                                            "text":  "When removing a portion of speech, check the words immediately before and after the proposed cut. Retain enough surrounding words to ensure the remaining audio forms a grammatical, understandable, and natural sentence. Never leave broken phrases or missing words that are needed to complete an expression.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m644a25",
+                                                            "text":  "Repeating of the word banana indicates a placeholder in that location where A-roll should be inserted.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek"
+                                                        },
+                                                        {
+                                                            "id":  "mf6335e",
+                                                            "text":  "When a speaker repeats a phrase several times while trying to formulate a thought, retain the clearest, most complete coherent attempt. Do not automatically discard earlier attempts if they contain distinct information that is missing from the final attempt.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mf6335e-8590",
+                                                            "text":  "When a speaker repeats a phrase several times while trying to formulate a thought, retain the clearest, most complete coherent attempt. Do not automatically discard earlier attempts if they contain distinct information that is missing from the final attempt.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mf6335e-c6a8",
+                                                            "text":  "When a speaker repeats a phrase several times while trying to formulate a thought, retain the clearest, most complete coherent attempt. Do not automatically discard earlier attempts if they contain distinct information that is missing from the final attempt.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mf6335e-1f75",
+                                                            "text":  "When a speaker repeats a phrase several times while trying to formulate a thought, retain the clearest, most complete coherent attempt. Do not automatically discard earlier attempts if they contain distinct information that is missing from the final attempt.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mc0d95f",
+                                                            "text":  "Remove personal qualifiers such as \"for me,\" \"personally,\" and \"I think\" only when they are accidentally repeated or clearly redundant within the same thought. Preserve them when they express a meaningful personal perspective, opinion, or qualification.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mc0d95f-8590",
+                                                            "text":  "Remove personal qualifiers such as \"for me,\" \"personally,\" and \"I think\" only when they are accidentally repeated or clearly redundant within the same thought. Preserve them when they express a meaningful personal perspective, opinion, or qualification.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mc0d95f-c6a8",
+                                                            "text":  "Remove personal qualifiers such as \"for me,\" \"personally,\" and \"I think\" only when they are accidentally repeated or clearly redundant within the same thought. Preserve them when they express a meaningful personal perspective, opinion, or qualification.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mc0d95f-1f75",
+                                                            "text":  "Remove personal qualifiers such as \"for me,\" \"personally,\" and \"I think\" only when they are accidentally repeated or clearly redundant within the same thought. Preserve them when they express a meaningful personal perspective, opinion, or qualification.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m3202cb",
+                                                            "text":  "Remove unnecessary repeated conjunctions and transition words, such as \"so so,\" when they are accidental speech repetitions. Preserve transitions that help connect ideas or make the sentence sound natural.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m3202cb-8590",
+                                                            "text":  "Remove unnecessary repeated conjunctions and transition words, such as \"so so,\" when they are accidental speech repetitions. Preserve transitions that help connect ideas or make the sentence sound natural.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m3202cb-c6a8",
+                                                            "text":  "Remove unnecessary repeated conjunctions and transition words, such as \"so so,\" when they are accidental speech repetitions. Preserve transitions that help connect ideas or make the sentence sound natural.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m3202cb-1f75",
+                                                            "text":  "Remove unnecessary repeated conjunctions and transition words, such as \"so so,\" when they are accidental speech repetitions. Preserve transitions that help connect ideas or make the sentence sound natural.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-17 21:48",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mcf4187",
+                                                            "text":  "When consecutive sentences or sentence attempts express the same idea, evaluate them together and combine them into one clean, complete sentence. Remove earlier redundant versions and unnecessary introductory wording, even if those earlier sentences are grammatically correct. Preserve distinct information from the surrounding sentences, and use only the speaker\u0027s original words in their original order. Do not rewrite, paraphrase, substitute, or add words.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 05:02",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mcf4187-8590",
+                                                            "text":  "When consecutive sentences or sentence attempts express the same idea, evaluate them together and combine them into one clean, complete sentence. Remove earlier redundant versions and unnecessary introductory wording, even if those earlier sentences are grammatically correct. Preserve distinct information from the surrounding sentences, and use only the speaker\u0027s original words in their original order. Do not rewrite, paraphrase, substitute, or add words.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 05:02",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mcf4187-c6a8",
+                                                            "text":  "When consecutive sentences or sentence attempts express the same idea, evaluate them together and combine them into one clean, complete sentence. Remove earlier redundant versions and unnecessary introductory wording, even if those earlier sentences are grammatically correct. Preserve distinct information from the surrounding sentences, and use only the speaker\u0027s original words in their original order. Do not rewrite, paraphrase, substitute, or add words.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 05:02",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mcf4187-1f75",
+                                                            "text":  "When consecutive sentences or sentence attempts express the same idea, evaluate them together and combine them into one clean, complete sentence. Remove earlier redundant versions and unnecessary introductory wording, even if those earlier sentences are grammatically correct. Preserve distinct information from the surrounding sentences, and use only the speaker\u0027s original words in their original order. Do not rewrite, paraphrase, substitute, or add words.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 05:02",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m4a1ff1",
+                                                            "text":  "Do not remove a phrase simply because similar words or sentence structures appear nearby. Only remove it when the speaker is genuinely repeating the same information or restarting the same thought. Preserve separate facts, features, examples, actions, benefits, and explanations, even when they use similar wording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m4a1ff1-8590",
+                                                            "text":  "Do not remove a phrase simply because similar words or sentence structures appear nearby. Only remove it when the speaker is genuinely repeating the same information or restarting the same thought. Preserve separate facts, features, examples, actions, benefits, and explanations, even when they use similar wording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m4a1ff1-c6a8",
+                                                            "text":  "Do not remove a phrase simply because similar words or sentence structures appear nearby. Only remove it when the speaker is genuinely repeating the same information or restarting the same thought. Preserve separate facts, features, examples, actions, benefits, and explanations, even when they use similar wording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m4a1ff1-1f75",
+                                                            "text":  "Do not remove a phrase simply because similar words or sentence structures appear nearby. Only remove it when the speaker is genuinely repeating the same information or restarting the same thought. Preserve separate facts, features, examples, actions, benefits, and explanations, even when they use similar wording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m853561",
+                                                            "text":  "When the speaker lists multiple features, benefits, measurements, examples, or actions, preserve each distinct item. Repeated sentence openings such as \"you can,\" \"it has,\" or \"I can\" do not make the items redundant. Only remove an item when it is genuinely repeated or clearly abandoned.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek"
+                                                        },
+                                                        {
+                                                            "id":  "m2216e7",
+                                                            "text":  "Before removing a complete sentence or phrase, determine whether it communicates useful information that is not expressed elsewhere. Do not classify a complete sentence as an abandoned start just because another sentence follows it or discusses a related subject.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m2216e7-8590",
+                                                            "text":  "Before removing a complete sentence or phrase, determine whether it communicates useful information that is not expressed elsewhere. Do not classify a complete sentence as an abandoned start just because another sentence follows it or discusses a related subject.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m2216e7-c6a8",
+                                                            "text":  "Before removing a complete sentence or phrase, determine whether it communicates useful information that is not expressed elsewhere. Do not classify a complete sentence as an abandoned start just because another sentence follows it or discusses a related subject.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m2216e7-1f75",
+                                                            "text":  "Before removing a complete sentence or phrase, determine whether it communicates useful information that is not expressed elsewhere. Do not classify a complete sentence as an abandoned start just because another sentence follows it or discusses a related subject.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "me1913b",
+                                                            "text":  "Never remove a distinct product feature, specification, capability, limitation, or demonstration simply because similar information appears nearby. Preserve specific details even when a later sentence summarizes them more generally.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek"
+                                                        },
+                                                        {
+                                                            "id":  "mca32cc",
+                                                            "text":  "Preserve natural reactions, opinions, and conversational expressions such as \"oh, nice,\" \"I like that,\" and \"unfortunately\" when they communicate a genuine reaction, preference, or tone. Do not automatically classify short expressions as filler.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mca32cc-8590",
+                                                            "text":  "Preserve natural reactions, opinions, and conversational expressions such as \"oh, nice,\" \"I like that,\" and \"unfortunately\" when they communicate a genuine reaction, preference, or tone. Do not automatically classify short expressions as filler.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mca32cc-c6a8",
+                                                            "text":  "Preserve natural reactions, opinions, and conversational expressions such as \"oh, nice,\" \"I like that,\" and \"unfortunately\" when they communicate a genuine reaction, preference, or tone. Do not automatically classify short expressions as filler.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mca32cc-1f75",
+                                                            "text":  "Preserve natural reactions, opinions, and conversational expressions such as \"oh, nice,\" \"I like that,\" and \"unfortunately\" when they communicate a genuine reaction, preference, or tone. Do not automatically classify short expressions as filler.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m0e81e9",
+                                                            "text":  "Preserve intentional sound effects, playful expressions, and repeated sounds that are part of the content or a product demonstration. Do not classify intentional sounds such as \"pew pew\" as accidental stuttering.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek"
+                                                        },
+                                                        {
+                                                            "id":  "m32fe08",
+                                                            "text":  "When the speaker is demonstrating a product, app, feature, or interaction, preserve the spoken instructions, prompts, reactions, and distinct steps that help explain the demonstration. Do not remove them simply because they contain repeated sentence structures.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m32fe08-8590",
+                                                            "text":  "When the speaker is demonstrating a product, app, feature, or interaction, preserve the spoken instructions, prompts, reactions, and distinct steps that help explain the demonstration. Do not remove them simply because they contain repeated sentence structures.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m32fe08-1f75",
+                                                            "text":  "When the speaker is demonstrating a product, app, feature, or interaction, preserve the spoken instructions, prompts, reactions, and distinct steps that help explain the demonstration. Do not remove them simply because they contain repeated sentence structures.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mf4b1f5",
+                                                            "text":  "Only remove speech when there is a clear reason, such as an obvious stutter, abandoned start, redundant attempt, or meaningless filler. If it is unclear whether a phrase is redundant or contains useful information, preserve it and flag it for review rather than deleting it.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mf4b1f5-8590",
+                                                            "text":  "Only remove speech when there is a clear reason, such as an obvious stutter, abandoned start, redundant attempt, or meaningless filler. If it is unclear whether a phrase is redundant or contains useful information, preserve it and flag it for review rather than deleting it.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mf4b1f5-c6a8",
+                                                            "text":  "Only remove speech when there is a clear reason, such as an obvious stutter, abandoned start, redundant attempt, or meaningless filler. If it is unclear whether a phrase is redundant or contains useful information, preserve it and flag it for review rather than deleting it.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "mf4b1f5-1f75",
+                                                            "text":  "Only remove speech when there is a clear reason, such as an obvious stutter, abandoned start, redundant attempt, or meaningless filler. If it is unclear whether a phrase is redundant or contains useful information, preserve it and flag it for review rather than deleting it.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m592ee9",
+                                                            "text":  "Never remove words that complete an expression, name a feature, describe a measurement, or connect related information. For example, do not remove \"pressure\" from \"blood pressure\" or \"default\" from \"turned on by default\" unless the entire surrounding phrase is being removed.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m592ee9-8590",
+                                                            "text":  "Never remove words that complete an expression, name a feature, describe a measurement, or connect related information. For example, do not remove \"pressure\" from \"blood pressure\" or \"default\" from \"turned on by default\" unless the entire surrounding phrase is being removed.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m592ee9-c6a8",
+                                                            "text":  "Never remove words that complete an expression, name a feature, describe a measurement, or connect related information. For example, do not remove \"pressure\" from \"blood pressure\" or \"default\" from \"turned on by default\" unless the entire surrounding phrase is being removed.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m592ee9-1f75",
+                                                            "text":  "Never remove words that complete an expression, name a feature, describe a measurement, or connect related information. For example, do not remove \"pressure\" from \"blood pressure\" or \"default\" from \"turned on by default\" unless the entire surrounding phrase is being removed.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "md49533",
+                                                            "text":  "Do not rearrange sentences, phrases, or words. All retained speech must remain in its original chronological order. Editing should only remove unwanted portions of the original recording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "md49533-8590",
+                                                            "text":  "Do not rearrange sentences, phrases, or words. All retained speech must remain in its original chronological order. Editing should only remove unwanted portions of the original recording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "md49533-c6a8",
+                                                            "text":  "Do not rearrange sentences, phrases, or words. All retained speech must remain in its original chronological order. Editing should only remove unwanted portions of the original recording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "md49533-1f75",
+                                                            "text":  "Do not rearrange sentences, phrases, or words. All retained speech must remain in its original chronological order. Editing should only remove unwanted portions of the original recording.",
+                                                            "on":  false,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 06:14",
+                                                            "off_note":  "2026-12-18: covered by the rewritten cut prompt; switch back on in Cutroom if wanted",
+                                                            "scope":  "TutorialGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m5f8882",
+                                                            "text":  "When I attempt the same thought several times in a row, keep only the last attempt and cut every earlier one, even if an earlier attempt is a complete sentence. Once I get it right I am done, so the last statement is always the one to keep. Never cut the last attempt in favor of an earlier one.",
+                                                            "on":  true,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 22:23",
+                                                            "scope":  "GoTechGeek"
+                                                        },
+                                                        {
+                                                            "id":  "m5ff800",
+                                                            "text":  "The opening hook and the final verdict are the most important parts. Never cut a complete sentence from the first 20 seconds or the closing verdict unless it is a clear retake of the sentence after it.",
+                                                            "on":  true,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 22:58",
+                                                            "scope":  "GoTechGeek",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "m5ff800-8590",
+                                                            "text":  "The opening hook and the final verdict are the most important parts. Never cut a complete sentence from the first 20 seconds or the closing verdict unless it is a clear retake of the sentence after it.",
+                                                            "on":  true,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 22:58",
+                                                            "scope":  "McKay C",
+                                                            "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                        },
+                                                        {
+                                                            "id":  "md205d9",
+                                                            "text":  "List items and feature names are never redundancy. Never cut a feature mention as a restatement.",
+                                                            "on":  true,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-18 22:58",
+                                                            "scope":  "GoTechGeek"
+                                                        },
+                                                        {
+                                                            "id":  "m3306d6",
+                                                            "text":  "Cuts should be non-existent or very light. Only cut obvious mistakes or silences of about 1 second or longer with no talking. Keep natural pauses, reactions, laughter, and overlapping speech.",
+                                                            "on":  true,
+                                                            "project":  "",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "source":  "destination setup",
+                                                            "added":  "2026-12-21 16:42"
+                                                        },
+                                                        {
+                                                            "id":  "ma7873f",
+                                                            "text":  "Never cut one speaker to favor the other. Both speakers stay in the conversation.",
+                                                            "on":  true,
+                                                            "project":  "",
+                                                            "scope":  "McKay C - Podcast",
+                                                            "source":  "destination setup",
+                                                            "added":  "2026-12-21 16:42"
+                                                        },
+                                                        {
+                                                            "id":  "m73b932",
+                                                            "text":  "Keep screen-share demonstration steps complete. Cut only clear retakes and long silences.",
+                                                            "on":  true,
+                                                            "project":  "",
+                                                            "scope":  "McKay C",
+                                                            "source":  "destination setup",
+                                                            "added":  "2026-12-21 16:42"
+                                                        },
+                                                        {
+                                                            "id":  "m29e7d1",
+                                                            "text":  "Never cut a step, setting, or result. Cut only clear retakes and long silences.",
+                                                            "on":  true,
+                                                            "project":  "",
+                                                            "scope":  "TutorialGeek",
+                                                            "source":  "destination setup",
+                                                            "added":  "2026-12-21 16:42"
+                                                        },
+                                                        {
+                                                            "id":  "m5ba32e",
+                                                            "text":  "Never cut a whole major section or topic. If a section would mostly disappear, flag it instead of cutting it.",
+                                                            "on":  true,
+                                                            "project":  "",
+                                                            "source":  "you",
+                                                            "added":  "2026-12-22 15:40",
+                                                            "scope":  "GoTechGeek"
+                                                        }
+                                                    ],
+                                           "deleted":  [
+
+                                                       ]
+                                       },
+                    "project-plan":  {
+                                         "off":  [
+
+                                                 ],
+                                         "edits":  {
+                                                       "dfc5555":  "Files that have numbering should be placed in that order."
+                                                   },
+                                         "mine":  [
+                                                      {
+                                                          "id":  "m624bb3",
+                                                          "text":  "The review video always starts and finishes the video. All other A-roll goes in the middle, in the banana section, in file name order.",
+                                                          "on":  true,
+                                                          "project":  "",
+                                                          "source":  "you",
+                                                          "added":  "2026-12-18 22:23",
+                                                          "scope":  "GoTechGeek"
+                                                      },
+                                                      {
+                                                          "id":  "macb758",
+                                                          "text":  "Open with 3 short teaser clips from later in the conversation, then the full conversation in original order. Do not reorder topics.",
+                                                          "on":  true,
+                                                          "project":  "",
+                                                          "scope":  "McKay C - Podcast",
+                                                          "source":  "destination setup",
+                                                          "added":  "2026-12-21 16:42"
+                                                      },
+                                                      {
+                                                          "id":  "m88b2ea",
+                                                          "text":  "Structure the video as hook, problem, explanation with screen share, examples, then a takeaway for Amazon Influencer creators. Use chapters per topic.",
+                                                          "on":  true,
+                                                          "project":  "",
+                                                          "scope":  "McKay C",
+                                                          "source":  "destination setup",
+                                                          "added":  "2026-12-21 16:42"
+                                                      },
+                                                      {
+                                                          "id":  "me24f14",
+                                                          "text":  "Present numbered steps in order, show each step completely before moving on, and end with a recap.",
+                                                          "on":  true,
+                                                          "project":  "",
+                                                          "scope":  "TutorialGeek",
+                                                          "source":  "destination setup",
+                                                          "added":  "2026-12-21 16:42"
+                                                      },
+                                                      {
+                                                          "id":  "m4e9603",
+                                                          "text":  "Never cut a whole major section or topic. Every planned section must survive in the cut; if a section would mostly disappear, flag it for McKay instead.",
+                                                          "on":  true,
+                                                          "project":  "",
+                                                          "source":  "you",
+                                                          "added":  "2026-12-22 15:40",
+                                                          "scope":  "GoTechGeek"
+                                                      }
+                                                  ]
+                                     },
+                    "broll":  {
+                                  "off":  [
+
+                                          ],
+                                  "edits":  {
+
+                                            },
+                                  "mine":  [
+                                               {
+                                                   "id":  "m412d5d",
+                                                   "text":  "sometimes there may be more than one product. The product folder product information should be the best clue for what the product or products are.",
+                                                   "on":  true,
+                                                   "project":  "",
+                                                   "source":  "you",
+                                                   "added":  "2026-12-18 00:50",
+                                                   "scope":  "GoTechGeek"
+                                               },
+                                               {
+                                                   "id":  "m00f3c7",
+                                                   "text":  "take note of the interest level for shots. Showing a product in action will have more interest than simply a closeup of the product.",
+                                                   "on":  true,
+                                                   "project":  "",
+                                                   "source":  "you",
+                                                   "added":  "2026-12-18 00:50",
+                                                   "scope":  "GoTechGeek"
+                                               }
+                                           ],
+                                  "deleted":  [
+                                                  "d2c3649",
+                                                  "d31fabf",
+                                                  "d9b7de8",
+                                                  "da56b71"
+                                              ]
+                              },
+                    "graphics-plan":  {
+                                          "off":  [
+
+                                                  ],
+                                          "edits":  {
+
+                                                    },
+                                          "mine":  [
+                                                       {
+                                                           "id":  "mb4b33e",
+                                                           "text":  "Never create numbered lists, numbered slides, or numbered graphic elements, even when the product information or script contains numbered items.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 16:32",
+                                                           "scope":  "GoTechGeek",
+                                                           "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                       },
+                                                       {
+                                                           "id":  "mb4b33e-8590",
+                                                           "text":  "Never create numbered lists, numbered slides, or numbered graphic elements, even when the product information or script contains numbered items.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 16:32",
+                                                           "scope":  "McKay C",
+                                                           "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                       },
+                                                       {
+                                                           "id":  "mb4b33e-c6a8",
+                                                           "text":  "Never create numbered lists, numbered slides, or numbered graphic elements, even when the product information or script contains numbered items.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 16:32",
+                                                           "scope":  "McKay C - Podcast",
+                                                           "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                       },
+                                                       {
+                                                           "id":  "mb2e0cc",
+                                                           "text":  "Keep graphic text concise and easy to read at a glance.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "GoTechGeek",
+                                                           "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                       },
+                                                       {
+                                                           "id":  "mb2e0cc-8590",
+                                                           "text":  "Keep graphic text concise and easy to read at a glance.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "McKay C",
+                                                           "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                       },
+                                                       {
+                                                           "id":  "mb2e0cc-c6a8",
+                                                           "text":  "Keep graphic text concise and easy to read at a glance.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "McKay C - Podcast",
+                                                           "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                       },
+                                                       {
+                                                           "id":  "mb2e0cc-1f75",
+                                                           "text":  "Keep graphic text concise and easy to read at a glance.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "TutorialGeek",
+                                                           "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                       },
+                                                       {
+                                                           "id":  "mc4229d",
+                                                           "text":  "Use the same terminology as the product information and the speaker whenever possible.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "GoTechGeek",
+                                                           "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                       },
+                                                       {
+                                                           "id":  "mc4229d-1f75",
+                                                           "text":  "Use the same terminology as the product information and the speaker whenever possible.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "TutorialGeek",
+                                                           "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                       },
+                                                       {
+                                                           "id":  "mdf720b",
+                                                           "text":  "When the product is shown from a steady top-down or overhead view, consider adding callouts identifying visible buttons, ports, controls, components, and other important features.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "GoTechGeek"
+                                                       },
+                                                       {
+                                                           "id":  "mbc0715",
+                                                           "text":  "When multiple products are shown together in an overhead or stationary shot, add clear individual product labels to identify each product.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "GoTechGeek"
+                                                       },
+                                                       {
+                                                           "id":  "mcf96ba",
+                                                           "text":  "Do not create callouts for features that cannot be confidently identified from the footage or product information.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "GoTechGeek",
+                                                           "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                       },
+                                                       {
+                                                           "id":  "mcf96ba-1f75",
+                                                           "text":  "Do not create callouts for features that cannot be confidently identified from the footage or product information.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "TutorialGeek",
+                                                           "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                       },
+                                                       {
+                                                           "id":  "m6b5407",
+                                                           "text":  "When the speaker discusses product specifications, consider creating a consolidated specification graphic that includes the important specifications mentioned in the narration.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "GoTechGeek"
+                                                       },
+                                                       {
+                                                           "id":  "mfc7208",
+                                                           "text":  "Include additional relevant specifications from Product Info that the speaker does not mention when they provide useful context for evaluating the product.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "GoTechGeek"
+                                                       },
+                                                       {
+                                                           "id":  "m7e9343",
+                                                           "text":  "Prioritize specifications that help viewers understand the product\u0027s capabilities, performance, compatibility, dimensions, or limitations.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "GoTechGeek"
+                                                       },
+                                                       {
+                                                           "id":  "m81dd5b",
+                                                           "text":  "When the speaker discusses a product feature without explaining its technical specifications, consider creating a fact card that communicates the relevant product information.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "GoTechGeek"
+                                                       },
+                                                       {
+                                                           "id":  "m716cf1",
+                                                           "text":  "Never include a specification or product claim that is not supported by Product Info.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-17 22:26",
+                                                           "scope":  "GoTechGeek"
+                                                       },
+                                                       {
+                                                           "id":  "m8e07a8",
+                                                           "text":  "In a comparison, if a spec or feature graphic is made for one product, make the matching graphic for every other product with the same rows, so the comparison is fair.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "source":  "you",
+                                                           "added":  "2026-12-18 22:58",
+                                                           "scope":  "GoTechGeek"
+                                                       },
+                                                       {
+                                                           "id":  "mbab5ee",
+                                                           "text":  "Graphics should be light, mostly section titles and text that enhances the conversation. No spec cards and no product callouts.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "scope":  "McKay C - Podcast",
+                                                           "source":  "destination setup",
+                                                           "added":  "2026-12-21 16:42"
+                                                       },
+                                                       {
+                                                           "id":  "m964555",
+                                                           "text":  "Use the Editorial graphics style by default for podcast videos.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "scope":  "McKay C - Podcast",
+                                                           "source":  "destination setup",
+                                                           "added":  "2026-12-21 16:42"
+                                                       },
+                                                       {
+                                                           "id":  "m6cd20b",
+                                                           "text":  "Use titles and key-point text only, focused on creators. No product spec graphics unless a product is the topic.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "scope":  "McKay C",
+                                                           "source":  "destination setup",
+                                                           "added":  "2026-12-21 16:42"
+                                                       },
+                                                       {
+                                                           "id":  "m67ebd9",
+                                                           "text":  "Use step titles and on-screen labels for settings. Numbered graphics are allowed for steps.",
+                                                           "on":  true,
+                                                           "project":  "",
+                                                           "scope":  "TutorialGeek",
+                                                           "source":  "destination setup",
+                                                           "added":  "2026-12-21 16:42"
+                                                       }
+                                                   ],
+                                          "deleted":  [
+                                                          "d03ed79",
+                                                          "d13fa9f",
+                                                          "d29b0a6",
+                                                          "d2ad4d7",
+                                                          "d36aa8c",
+                                                          "d3c5d85",
+                                                          "d5246de",
+                                                          "d724704",
+                                                          "de57935",
+                                                          "de666f7"
+                                                      ]
+                                      },
+                    "broll-graphics":  {
+                                           "off":  [
+
+                                                   ],
+                                           "edits":  {
+
+                                                     },
+                                           "mine":  [
+
+                                                    ],
+                                           "deleted":  [
+                                                           "d02ae9e",
+                                                           "d1523a0",
+                                                           "d330b67",
+                                                           "d7aab89",
+                                                           "d8fc2b1"
+                                                       ]
+                                       },
+                    "broll-plan":  {
+                                       "off":  [
+
+                                               ],
+                                       "edits":  {
+
+                                                 },
+                                       "mine":  [
+                                                    {
+                                                        "id":  "ma1e246",
+                                                        "text":  "Prioritize b-roll that directly illustrates the exact product, feature, action, or concept being discussed in the corresponding sentence.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 16:34",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "m93593e",
+                                                        "text":  "Prefer close-ups, demonstrations, different camera angles, and visually interesting product footage over repeatedly showing the same general product view.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-18 00:50",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "mb2bec1",
+                                                        "text":  "Prioritize footage that shows the product being used whenever the speaker discusses how a feature works.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "ma1b542",
+                                                        "text":  "When the speaker discusses a comparison, limitation, or problem, look for footage that visually communicates the comparison, limitation, or problem.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "mb86296",
+                                                        "text":  "Use talking-head footage strategically at important moments, such as introductions, personal opinions, transitions, and conclusions.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek",
+                                                        "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                    },
+                                                    {
+                                                        "id":  "mb86296-8590",
+                                                        "text":  "Use talking-head footage strategically at important moments, such as introductions, personal opinions, transitions, and conclusions.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "McKay C",
+                                                        "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                    },
+                                                    {
+                                                        "id":  "mb86296-c6a8",
+                                                        "text":  "Use talking-head footage strategically at important moments, such as introductions, personal opinions, transitions, and conclusions.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "McKay C - Podcast",
+                                                        "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                    },
+                                                    {
+                                                        "id":  "mb86296-1f75",
+                                                        "text":  "Use talking-head footage strategically at important moments, such as introductions, personal opinions, transitions, and conclusions.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "TutorialGeek",
+                                                        "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                    },
+                                                    {
+                                                        "id":  "mda35b0",
+                                                        "text":  "Do not unnecessarily cover Setup, Test, Mic Test, Demo, or other product demonstration A-roll with b-roll because these recordings are already intended to show the product or demonstrate its features.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "mcb9e7d",
+                                                        "text":  "When selecting b-roll for Review footage, look for corresponding footage from Setup, Test, Mic Test, Demo, and other A-roll recordings whenever it illustrates the narration.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "m5b1210",
+                                                        "text":  "Only use phone screen recordings over Review footage when the speaker is discussing or demonstrating something related to the smartphone app.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "mdf9e95",
+                                                        "text":  "When the speaker is already showing the physical phone in the original A-roll footage, do not add a separate phone screen recording over that footage.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "m3725ff",
+                                                        "text":  "Use longer b-roll shots when they contain a meaningful demonstration that benefits from being seen in its entirety.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "m85954d",
+                                                        "text":  "Never select b-roll containing visible personal information, including names, addresses, phone numbers, email addresses, account information, or other identifying details.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek",
+                                                        "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                    },
+                                                    {
+                                                        "id":  "m85954d-8590",
+                                                        "text":  "Never select b-roll containing visible personal information, including names, addresses, phone numbers, email addresses, account information, or other identifying details.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "McKay C",
+                                                        "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                    },
+                                                    {
+                                                        "id":  "m85954d-c6a8",
+                                                        "text":  "Never select b-roll containing visible personal information, including names, addresses, phone numbers, email addresses, account information, or other identifying details.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "McKay C - Podcast",
+                                                        "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                    },
+                                                    {
+                                                        "id":  "m85954d-1f75",
+                                                        "text":  "Never select b-roll containing visible personal information, including names, addresses, phone numbers, email addresses, account information, or other identifying details.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "TutorialGeek",
+                                                        "copied_from":  "All-destination rule before 2026-12-21 migration"
+                                                    },
+                                                    {
+                                                        "id":  "m753ad6",
+                                                        "text":  "Do not select footage that contradicts what the speaker is saying or misrepresents how the product works.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "m8f93ee",
+                                                        "text":  "Prioritize using relevant b-roll to cover jump cuts in Review A-roll so edits between separate speaking attempts are not visually distracting.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "m82de74",
+                                                        "text":  "For Setup, Test, Mic Test, Demo, and other demonstration A-roll, only occasionally use b-roll to cover jump cuts when the cut is particularly noticeable or visually distracting.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-17 22:46",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "m0pen19",
+                                                        "on":  true,
+                                                        "source":  "you",
+                                                        "project":  "",
+                                                        "text":  "Opening pattern: start with one of the most interesting shots, or b-roll directly related to what I am talking about, for 1 to 2 seconds. Then show my face on the A-roll for 1 to 2 seconds so viewers know I am a real person. Then another great shot, related to what I am talking about or interesting in general, for 2 to 3 seconds. Interesting, face, interesting: set the tone and show it is not simply a voice over video.",
+                                                        "scope":  "GoTechGeek"
+                                                    },
+                                                    {
+                                                        "id":  "me48155",
+                                                        "text":  "Vary b-roll shot lengths. When many features are mentioned and footage exists for each, short segments of all those features are good. Match each shot length to how long the feature is discussed; avoid a uniform grid of equal-length shots.",
+                                                        "on":  true,
+                                                        "project":  "",
+                                                        "source":  "you",
+                                                        "added":  "2026-12-22 15:40",
+                                                        "scope":  "GoTechGeek"
+                                                    }
+                                                ],
+                                       "deleted":  [
+                                                       "d02e351"
+                                                   ]
+                                   },
+                    "aroll-eval":  {
+                                       "off":  [
+
+                                               ],
+                                       "deleted":  [
+                                                       "d05210d",
+                                                       "d590b0d",
+                                                       "d87e2b7"
+                                                   ],
+                                       "edits":  {
+
+                                                 },
+                                       "mine":  [
+
+                                                ]
+                                   },
+                    "publish-info":  {
+                                         "mine":  [
+
+                                                  ]
+                                     }
+                },
+    "settings":  {
+                     "cutlist":  {
+                                     "max_pause":  0.42,
+                                     "when_unsure":  "cut"
+                                 },
+                     "graphics-plan":  {
+
+                                       },
+                     "broll-plan":  {
+                                        "coverage":  30,
+                                        "variety":  "medium"
+                                    }
+                 },
+    "project_settings":  {
+
+                         }
+}

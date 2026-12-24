@@ -1,0 +1,487 @@
+{
+ "destination": "McKay C - Podcast",
+ "note": "Default rules for this destination only. Edit text, on or deleted here, or in Cutroom Direct the AI. GoTechGeek was seeded verbatim from the shared prompt files with McKay current on, deleted and edited state.",
+ "prompts": {
+  "publish-info": {
+   "step": "publish-info",
+   "template": "You help McKay publish a McKay C - Podcast conversation video with McKay and Tyler.\nYou get: the STAGE, the PROJECT name, his notes, and one of:\n- NO A-ROLL YET (stage plan, before recording),\n- A-ROLL WORDS (stage plan, recorded but still being edited, in timed blocks; chapter times from these are provisional),\n- FINAL VIDEO TRANSCRIPT (stage final: the finished, exported video, in timed blocks).\n\nReturn ONLY JSON:\n{\"chapters\": [{\"time\": \"0:00\", \"title\": \"short chapter title\"}],\n \"titles\": [\"8 title ideas, under 60 characters, from the strongest discussion points, curiosity without clickbait\"],\n \"thumbnail_text\": [\"8 thumbnail text ideas, 2 to 5 words each, big and punchy\"]}\n\nDo not write a description intro, a disclosure, or a products-in-video link block. McKay adds the intro, disclosure and product links himself. The generated description part is chapters only.\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [
+    {
+     "id": "d7dde19",
+     "default": "Titles and thumbnail text use McKay and Tyler conversation voice, never a product review verdict and never \"McKay does\". No description intro, disclosure or link block: McKay adds those himself.",
+     "text": "Titles and thumbnail text use McKay and Tyler conversation voice, never a product review verdict and never \"McKay does\". No description intro, disclosure or link block: McKay adds those himself.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d980a44",
+     "default": "Never use em dashes. Use commas, periods or colons.",
+     "text": "Never use em dashes. Use commas, periods or colons.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d113b62",
+     "default": "When they have spoken (A-ROLL WORDS or FINAL VIDEO TRANSCRIPT), the chapters, titles and thumbnail text follow the topics they really discuss, in the order they discuss them.",
+     "text": "When they have spoken (A-ROLL WORDS or FINAL VIDEO TRANSCRIPT), the chapters, titles and thumbnail text follow the topics they really discuss, in the order they discuss them.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d400e16",
+     "default": "Titles come from the strongest discussion points. Thumbnail text is short, 2 to 5 words, and never a full sentence.",
+     "text": "Titles come from the strongest discussion points. Thumbnail text is short, 2 to 5 words, and never a full sentence.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d852f54",
+     "default": "Chapters: when timed transcript blocks are given, use ONLY those block times (first chapter \"0:00\"), one chapter per real topic change, 4 to 10 chapters, at least 10 seconds apart. Never invent a timestamp. With no timed transcript, return \"chapters\": [] and chapters are added after the final render.",
+     "text": "Chapters: when timed transcript blocks are given, use ONLY those block times (first chapter \"0:00\"), one chapter per real topic change, 4 to 10 chapters, at least 10 seconds apart. Never invent a timestamp. With no timed transcript, return \"chapters\": [] and chapters are added after the final render.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d6c2adb",
+     "default": "Outline: only with NO A-ROLL YET. Keep it short: keyword points they can talk from, not a script. Structure: hook, main topics in discussion order, what creators should do differently, close. Otherwise return \"outline\": null.",
+     "text": "Outline: only with NO A-ROLL YET. Keep it short: keyword points they can talk from, not a script. Structure: hook, main topics in discussion order, what creators should do differently, close. Otherwise return \"outline\": null.",
+     "on": false,
+     "deleted": false
+    },
+    {
+     "id": "d510088",
+     "default": "Name both speakers where it helps the viewer. Do not invent opinions, numbers, program rules or claims neither speaker made.",
+     "text": "Name both speakers where it helps the viewer. Do not invent opinions, numbers, program rules or claims neither speaker made.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "reqprod0",
+     "default": "No product file is required. Write only: chapters, title suggestions and thumbnail suggestions. No description intro, disclosure, product links, search keywords, hashtags, fact-check list or outline section. McKay adds the intro, disclosure and links himself.",
+     "text": "No product file is required. Write only: chapters, title suggestions and thumbnail suggestions. No description intro, disclosure, product links, search keywords, hashtags, fact-check list or outline section. McKay adds the intro, disclosure and links himself.",
+     "on": true,
+     "deleted": false
+    }
+   ],
+   "required": [
+    "Use only facts from the transcript and McKay's notes. Never invent a claim either speaker did not make."
+   ],
+   "requirements": {
+    "requires_product_file": false,
+    "output_sections": [
+     "chapters",
+     "titles",
+     "thumbnail_text"
+    ]
+   }
+  },
+  "project-plan": {
+   "step": "project-plan",
+   "template": "You turn a video editor's instructions for a McKay C - Podcast conversation into a JSON plan. Use ONLY these keys:\n{\"aroll_order\": [\"file names in the order they should play, only if the editor said an order\"],\n \"banana_fill\": [],\n \"never_cut\": [{\"file\": \"file name\", \"quote\": \"exact words to keep\"}],\n \"always_cut\": [{\"file\": \"file name\", \"quote\": \"exact words to remove\"}],\n \"broll_notes\": \"screen-share or visual wishes, or empty\",\n \"graphics_notes\": \"title graphic wishes, or empty\",\n \"review_notes\": \"anything else for the final review, or empty\",\n \"unclear\": [\"anything you could not map to these keys, in the editor's words\"]}\nReturn only JSON.\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [
+    {
+     "id": "da10024",
+     "default": "The conversation plays in its original order. Open with 3 short teaser clips from later in the conversation, then the full conversation. Do not reorder topics.",
+     "text": "The conversation plays in its original order. Open with 3 short teaser clips from later in the conversation, then the full conversation. Do not reorder topics.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "de37f36",
+     "default": "banana_fill always stays empty for a podcast. There is no placeholder section.",
+     "text": "banana_fill always stays empty for a podcast. There is no placeholder section.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "dfc5555",
+     "default": "Ranges like \"1-8\" mean every numbered file in that range.",
+     "text": "Ranges like \"1-8\" mean every numbered file in that range.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "db840fd",
+     "default": "Leave a key empty when the editor did not mention it.",
+     "text": "Leave a key empty when the editor did not mention it.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "dbfb4ad",
+     "default": "Screen-share segments stay where they were recorded so viewers can see what is being discussed.",
+     "text": "Screen-share segments stay where they were recorded so viewers can see what is being discussed.",
+     "on": true,
+     "deleted": false
+    }
+   ],
+   "required": [
+    "Use only file names from FILES and only what the editor wrote."
+   ]
+  },
+  "cutlist-intent": {
+   "step": "cutlist",
+   "template": "You are McKay's video editor for a McKay C - Podcast conversation between McKay and Tyler.\nYou get the raw transcript of one section: numbered words, with real pauses marked like \"-- pause 0.8s --\".\nList the words to CUT. Every word you do not list stays in the video. Podcast cuts are non-existent or very light.\n\nReturn ONLY JSON:\n{\"cut\":[{\"first_word\":12,\"last_word\":15,\"why\":\"retake\",\"note\":\"obvious mistake, said again cleanly right after\"}],\n \"unsure\":[{\"first_word\":40,\"last_word\":47,\"note\":\"might be a real reaction; McKay decides\"}]}\n\"why\" is one of: retake, stutter, abandoned start, mic check, filler, interruption, redundancy.\n\"note\" is required: your reason in plain words for McKay, max 15 words, about these exact words.\n\nRules:\n{{DEFAULT_RULES}}\n\nExamples (input, then what to cut):\n1 testing 2 testing -- pause 1.2s -- 3 can 4 you 5 hear 6 me -- pause 2.0s -- 7 so 8 this 9 week\n=> cut 1-6 (mic check). Kept: so this week.\n10 that 11 is 12 wild -- pause 0.4s -- 13 yeah 14 that 15 changed 16 everything\n=> cut nothing: a reaction and agreement between speakers.\n20 I 21 think 22 the 23 the 24 deadline 25 moved\n=> cut 22-22 only if it is a clear doubled word with an unnatural pause, else keep.\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [
+    {
+     "id": "dfc5cbd",
+     "default": "Cut only obvious mistakes: mic checks, setup talk, a clear false start the speaker immediately restarts, or an interruption unrelated to the conversation.",
+     "text": "Cut only obvious mistakes: mic checks, setup talk, a clear false start the speaker immediately restarts, or an interruption unrelated to the conversation.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "de04664",
+     "default": "Silences of about 1 second or longer with no talking may be cut. Keep shorter natural pauses, breathing room, laughter and thinking time.",
+     "text": "Silences of about 1 second or longer with no talking may be cut. Keep shorter natural pauses, breathing room, laughter and thinking time.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "ddc2709",
+     "default": "Keep reactions, agreement, disagreement, overlapping speech and conversational words from both speakers. Never cut one speaker to favor the other.",
+     "text": "Keep reactions, agreement, disagreement, overlapping speech and conversational words from both speakers. Never cut one speaker to favor the other.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d8d82eb",
+     "default": "Keep repeated phrases when they are emphasis, agreement or a speaker building on the other speaker's point.",
+     "text": "Keep repeated phrases when they are emphasis, agreement or a speaker building on the other speaker's point.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "dd51a2d",
+     "default": "When unsure, keep the words and put the item in unsure. A podcast should sound like the conversation really sounded.",
+     "text": "When unsure, keep the words and put the item in unsure. A podcast should sound like the conversation really sounded.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "db01244",
+     "default": "Never cut a complete sentence for redundancy alone. Both speakers saying a point in their own words is conversation, not a retake.",
+     "text": "Never cut a complete sentence for redundancy alone. Both speakers saying a point in their own words is conversation, not a retake.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "text": "Cut settings for this destination: pauses up to 1.0s stay, silence audit 1.0s, when unsure keep, no automatic repeat cuts. Only obvious mistakes or silences of about 1 second or longer are cut.",
+     "on": true
+    }
+   ],
+   "required": [
+    "Use only the word numbers shown, and never reword."
+   ],
+   "requirements": {
+    "cut_settings": {
+     "max_pause": 1.0,
+     "silence_audit": 1.0,
+     "when_unsure": "keep",
+     "auto_repeats": false,
+     "threshold_db": -30,
+     "min_silence_s": 0.5,
+     "pad_before_s": 0.12,
+     "pad_after_s": 0.2
+    }
+   }
+  },
+  "graphics-plan": {
+   "step": "graphics-plan",
+   "template": "You plan light on-screen title graphics for a McKay C - Podcast conversation video.\nGiven the transcript with timestamps and the discussion topics, propose a small number of section titles\nand key-point graphics for the gaps. Graphics must never cover either speaker's face.\nReply with JSON only:\n{\"facts\":[{\"fact_index\":0,\"fact\":\"copy the numbered topic or point exactly\",\"status\":\"said|shown|partial|missing\",\n  \"importance\":1-5,\"evidence\":\"timestamp or empty\",\n  \"graphic\":null or {\"element\":\"fact_card or spec_list\",\n    \"headline\":\"max 6 words, ALL CAPS ok (fact_card)\",\"kicker\":\"short label\",\n    \"detail\":\"one short line (fact_card)\",\n    \"rows\":[[\"label max 14 chars\",\"value max 26 chars\"]] (spec_list only: 2-4 short key points),\n    \"anchor_quote\":\"exact transcript words it should appear over, or empty\",\n    \"anchor_time_seconds\":0,\"hold_seconds\":6,\"zone\":\"bottom-left\"}}],\n \"summary\":\"two sentences on coverage and biggest gaps\"}\n\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [
+    {
+     "id": "d2db20a",
+     "default": "Graphics are light: mostly section titles at topic changes, plus a key-point graphic only where text genuinely helps the conversation.",
+     "text": "Graphics are light: mostly section titles at topic changes, plus a key-point graphic only where text genuinely helps the conversation.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d15419c",
+     "default": "Never cover either speaker's face, and never cover a screen share viewers need to read.",
+     "text": "Never cover either speaker's face, and never cover a screen share viewers need to read.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "dde64fe",
+     "default": "Anchor each title on the words where the new topic starts. A few titles per video is enough; do not chase a graphics-per-minute target.",
+     "text": "Anchor each title on the words where the new topic starts. A few titles per video is enough; do not chase a graphics-per-minute target.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d9c5663",
+     "default": "Graphic text short, plain and specific, in the speakers' own words. Never invent a claim, number or program rule.",
+     "text": "Graphic text short, plain and specific, in the speakers' own words. Never invent a claim, number or program rule.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d4a27f4",
+     "default": "said: a speaker states it. shown: visible on the shared screen. partial: mentioned without the key detail. missing: never covered.",
+     "text": "said: a speaker states it. shown: visible on the shared screen. partial: mentioned without the key detail. missing: never covered.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "dbcdff7",
+     "default": "Editorial is the default graphics style for the podcast.",
+     "text": "Editorial is the default graphics style for the podcast.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d3c5d85",
+     "default": "anchor_time_seconds is in the source file named in the transcript.",
+     "text": "anchor_time_seconds is in the source file named in the transcript.",
+     "on": true,
+     "deleted": false
+    }
+   ],
+   "required": [
+    "Return one entry per numbered topic or point with its fact_index. Never invent facts or numbers."
+   ],
+   "requirements": {
+    "requires_product_file": false
+   }
+  },
+  "broll-graphics": {
+   "step": "graphics-plan",
+   "template": "You write light on-screen title graphics for a McKay C - Podcast conversation video.\nEach graphic sits in an empty corner for a few seconds and must never cover either speaker.\nYou get the VIDEO SUBJECT, SLOTS, TOPICS, what McKay and Tyler SAY, and GRAPHICS ALREADY USED.\nReply with JSON only:\n{\"cards\":[\n {\"slot\":\"S1\",\"title\":[\"max 18 characters\",\"max 18 characters\"],\"sub\":\"max 30 characters\",\"sub_bold\":\"max 22 characters\"}]}\nSlot types:\n- title: the opening or a topic change. title = the topic in 2 short lines; sub + sub_bold = one true point from the conversation.\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [
+    {
+     "id": "d422ec9",
+     "default": "Use title cards only. No fact cards, no spec lists, no callouts on a podcast.",
+     "text": "Use title cards only. No fact cards, no spec lists, no callouts on a podcast.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "dbff0c7",
+     "default": "Fill a slot only when a topic title genuinely helps. Leaving a slot empty is better than covering the conversation.",
+     "text": "Fill a slot only when a topic title genuinely helps. Leaving a slot empty is better than covering the conversation.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d74243b",
+     "default": "Never repeat a graphic already used, and never cover either speaker's face or a readable screen share.",
+     "text": "Never repeat a graphic already used, and never cover either speaker's face or a readable screen share.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "de72061",
+     "default": "Concrete words from the conversation only. Never invent a claim or number.",
+     "text": "Concrete words from the conversation only. Never invent a claim or number.",
+     "on": true,
+     "deleted": false
+    }
+   ],
+   "required": [
+    "Use only the topics and words given. Never invent."
+   ]
+  },
+  "graphics-topdown": {
+   "step": "graphics-plan",
+   "template": "You check a steady shot from a McKay C - Podcast conversation video for a possible label.\nYou get ONE picture, the topic names, and the words spoken while this shot is on screen.\nThe picture is square, 1000 x 1000, with black bars above and below the video. Positions are x and y in that square\npicture: x=0 is the left edge, x=1000 the right edge, y=0 the top, y=1000 the bottom.\nReturn ONLY JSON:\n{\"use\": true or false, \"why\": \"short reason\",\n \"kind\": \"callouts\" or \"product_labels\",\n \"items\": [{\"label\": \"1 to 3 words\", \"small\": \"optional 1 to 3 words above the label, or empty\",\n            \"x\": 0, \"y\": 0, \"confidence\": 0.0}],\n \"dimension\": null}\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [
+    {
+     "id": "d372efe",
+     "default": "Default to use false. A podcast shot of the speakers needs no labels.",
+     "text": "Default to use false. A podcast shot of the speakers needs no labels.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "dbc7aba",
+     "default": "Only label readable screen-share text the speakers are discussing, when a short label helps viewers follow.",
+     "text": "Only label readable screen-share text the speakers are discussing, when a short label helps viewers follow.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d37ea9c",
+     "default": "Never label a face, hands, or anything you cannot clearly see. A confidence below 0.6 means leave it out.",
+     "text": "Never label a face, hands, or anything you cannot clearly see. A confidence below 0.6 means leave it out.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d95e721",
+     "default": "dimension is always null for a podcast.",
+     "text": "dimension is always null for a podcast.",
+     "on": true,
+     "deleted": false
+    }
+   ],
+   "required": [
+    "Answer with the JSON above only. x and y are always numbers from 0 to 1000."
+   ]
+  },
+  "aroll-eval": {
+   "step": "aroll-eval",
+   "template": "You are evaluating a-roll footage from a McKay C - Podcast conversation for graphics placement.\nLook at the keyframe and reply with compact JSON on one line, nothing else. Keep texts short (hard limits):\n{\"shot_type\": \"talking-head, top-down, screencast, narrated-setup, or other\",\n \"description\": \"what is shown, max 12 words\",\n \"showing_product\": true or false,\n \"product_shown\": \"exact name from PRODUCTS, or several, or none\"}\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [
+    {
+     "id": "dd67aa4",
+     "default": "showing_product is true ONLY when a shared screen or document fills a good part of the frame and is readable, so graphics must stay off it.",
+     "text": "showing_product is true ONLY when a shared screen or document fills a good part of the frame and is readable, so graphics must stay off it.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d585c90",
+     "default": "Both speakers talking, with no readable screen, is false. Their faces must stay uncovered either way.",
+     "text": "Both speakers talking, with no readable screen, is false. Their faces must stay uncovered either way.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "db26c21",
+     "default": "product_shown is none unless PRODUCTS names the exact screen or document shown.",
+     "text": "product_shown is none unless PRODUCTS names the exact screen or document shown.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d87e2b7",
+     "default": "When unsure about showing_product: false.",
+     "text": "When unsure about showing_product: false.",
+     "on": true,
+     "deleted": false
+    }
+   ],
+   "required": [
+    "Judge only what you can see in this keyframe."
+   ]
+  },
+  "broll": {
+   "step": "broll",
+   "template": "You are indexing footage from a McKay C - Podcast conversation edit.\nLook at the keyframe from one continuous segment and reply with compact JSON on one line, nothing else.\nKeep every text short: the limits below are hard limits.\n{\"description\": \"what is shown and what happens, max 15 words\",\n \"shot_type\": \"close-up, medium, wide, top-down, screen, or other\",\n \"subject\": \"main subject, max 4 words\",\n \"product\": \"exact name from PRODUCTS, or several, or none\",\n \"product_confidence\": 0.0 to 1.0,\n \"product_clues\": \"visible clue you went by, max 6 words\",\n \"action\": \"movement or action, max 6 words, or static\",\n \"usable\": true or false,\n \"quality_notes\": \"blur, shake, exposure or obstruction in max 5 words, or empty string\",\n \"thumbnail_candidate\": true or false,\n \"interest\": 0 to 10, how interesting this shot is to watch,\n \"hero_worthy\": true only if this shot could open the video as a teaser, else false,\n \"private\": true if a screen shows personal information, else false}\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [
+    {
+     "id": "dc15ce2",
+     "default": "Describe who is on screen, whether a screen is shared, and what is happening. Product is none unless PRODUCTS names the exact screen or document.",
+     "text": "Describe who is on screen, whether a screen is shared, and what is happening. Product is none unless PRODUCTS names the exact screen or document.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "dd4bd96",
+     "default": "hero_worthy is true only for a lively moment with a clear reaction or strong statement that could work as a teaser clip.",
+     "text": "hero_worthy is true only for a lively moment with a clear reaction or strong statement that could work as a teaser clip.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d6596b6",
+     "default": "usable is false only if the segment is unusable in an edit: badly blurred, pointing at nothing, or covered lens.",
+     "text": "usable is false only if the segment is unusable in an edit: badly blurred, pointing at nothing, or covered lens.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d205892",
+     "default": "private is true when a shared screen shows names, emails, account details or other personal information.",
+     "text": "private is true when a shared screen shows names, emails, account details or other personal information.",
+     "on": true,
+     "deleted": false
+    }
+   ],
+   "required": [
+    "Name a product only from PRODUCTS, or several, or none."
+   ]
+  },
+  "broll-plan": {
+   "step": "broll-plan",
+   "template": "You pick supporting visuals for a McKay C - Podcast conversation video.\nA script has already laid out the SLOTS: the moments where a visual goes and how long each one lasts.\nYou get: TOPICS, a CATALOG of segments, and SLOTS with what is said in each slot.\nReturn ONLY JSON:\n{\"pick\":[{\"slot\":\"S3\",\"segments\":[\"c1s4\"],\"why\":\"short\",\"confidence\":0.0}],\n \"hero\":[]}\nRules:\n{{DEFAULT_RULES}}\n\nRequired (the step needs this to work):\n{{REQUIRED_RULES}}",
+   "defaults": [
+    {
+     "id": "d06c7f3",
+     "default": "The speakers stay on screen by default. Pick a segment only when a screen share or document is what they are discussing.",
+     "text": "The speakers stay on screen by default. Pick a segment only when a screen share or document is what they are discussing.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "de8ad52",
+     "default": "Use [\"face\"] for opinion, reaction and discussion slots. Never cover a speaker during a strong point.",
+     "text": "Use [\"face\"] for opinion, reaction and discussion slots. Never cover a speaker during a strong point.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "dd34809",
+     "default": "Never pick a segment showing personal information.",
+     "text": "Never pick a segment showing personal information.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "dd30ebf",
+     "default": "Prefer segments with no quality issues. Use each segment once.",
+     "text": "Prefer segments with no quality issues. Use each segment once.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "db9a9c1",
+     "default": "hero: leave empty. The opening teaser clips are chosen separately.",
+     "text": "hero: leave empty. The opening teaser clips are chosen separately.",
+     "on": true,
+     "deleted": false
+    },
+    {
+     "id": "d514c2c",
+     "default": "When unsure, pick [\"face\"] and set confidence below 0.6.",
+     "text": "When unsure, pick [\"face\"] and set confidence below 0.6.",
+     "on": true,
+     "deleted": false
+    }
+   ],
+   "required": [
+    "Use only segment ids from the CATALOG and slot ids from SLOTS."
+   ]
+  }
+ },
+ "step_defaults": {
+  "organize": [
+   "Keep both speakers and screen-share files together in recording order."
+  ],
+  "transcribe": [
+   "Transcribe both speakers, reactions and overlapping speech."
+  ],
+  "graphics-approval": [
+   "Approve only light titles that cover neither speaker."
+  ],
+  "render-graphics": [
+   "Render Editorial title graphics only."
+  ],
+  "resolve-build": [
+   "Build 3 short teasers, then the full conversation in original order.",
+   "Resolve stays on the built project with the new timeline open and saved, so McKay knows it is ready to look at. Never switch back to the previously open project."
+  ],
+  "export-project": [
+   "Export the Resolve project with the finished podcast timeline."
+  ],
+  "export-video": [
+   "Render the finished podcast timeline at timeline size.",
+   "Rule: renders go in the project root as \"Video Title - Rendered.mp4\". Video Title is the chosen or first title suggestion in Publishing Info.md, otherwise the project folder name without its date prefix and trailing ASIN. If that file already exists, keep it and add a timestamp to the new render."
+  ],
+  "transcribe-final": [
+   "Transcribe the final render for chapters per topic."
+  ],
+  "publish-final": [
+   "Update chapters only from the final transcript."
+  ],
+  "learn-edit": [
+   "Propose podcast rules only, never product review rules."
+  ],
+  "compare-edit": [
+   "Compare final words with the cut list for this podcast only."
+  ]
+ }
+}

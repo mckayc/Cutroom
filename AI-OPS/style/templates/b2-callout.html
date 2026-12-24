@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:'JetBrains Mono';src:url('assets/jetbrains-mono-latin-800-normal.woff2') format('woff2');font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+#root{width:100%;height:100%;position:relative}
+.callout{position:absolute}
+.zone-bottom-left{left:120px;bottom:160px}.zone-bottom-right{right:120px;bottom:160px}
+.zone-top-left{left:120px;top:140px}.zone-top-right{right:120px;top:140px}
+.tape{display:inline-block;background:#5D6B82;color:#EEF1F6;font-family:'JetBrains Mono';font-weight:800;font-size:34px;letter-spacing:.14em;text-transform:uppercase;padding:16px 30px;transform:rotate(-2deg);clip-path:polygon(1% 8%,99% 0,100% 92%,0 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.25),inset 0 -3px 0 rgba(0,0,0,.25),0 10px 28px rgba(0,0,0,.45)}
+.tape.detail-tape{background:#B8B3CF;color:#1B2230;font-size:28px;transform:rotate(1.5deg);margin-top:12px}
+.arrow{position:absolute;width:260px;height:160px;overflow:visible}
+.zone-bottom-left .arrow,.zone-top-left .arrow{left:60%;top:70%}
+.zone-bottom-right .arrow,.zone-top-right .arrow{right:60%;top:70%;transform:scaleX(-1)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="{{DURATION}}" data-width="1920" data-height="1080">
+<div class="callout {{ZONE_CLASS}} clip" data-start="0" data-duration="{{DURATION}}" data-track-index="0">
+<div class="tape">{{HEADLINE}}</div><br/><div class="tape detail-tape">{{DETAIL}}</div>
+<svg class="arrow" viewBox="0 0 260 160"><path id="curve" d="M10,10 C90,90 170,110 235,135" fill="none" stroke="#EEF1F6" stroke-width="5" stroke-linecap="round"/><path d="M235,135 L205,128 M235,135 L222,108" fill="none" stroke="#EEF1F6" stroke-width="5" stroke-linecap="round"/></svg>
+</div></div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo('.callout',{opacity:0,scale:.92},{opacity:1,scale:1,duration:.4,ease:'back.out(1.6)'},0);
+const p=document.getElementById('curve'),len=p.getTotalLength();
+p.style.strokeDasharray=len;p.style.strokeDashoffset=len;
+tl.to(p,{strokeDashoffset:0,duration:.6,ease:'power2.out'},.2);
+tl.to('.callout',{opacity:0,duration:.4,ease:'power2.in'},{{DURATION}}-0.4);
+window.__timelines['main']=tl;tl.seek(0);
+</script></body></html>

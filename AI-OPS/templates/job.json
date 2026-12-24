@@ -1,0 +1,8 @@
+{
+  "job": "video-prep",
+  "project_folder": "D:\\\\0ngoing Projects Drive\\\\Current Project Videos\\\\YYYY-MM-DD - Brand Model - ASIN",
+  "mode": "quick",
+  "requested_by": "McKay",
+  "requested_at": "",
+  "notes": "Drop a filled copy in jobs/inbox. A local watcher or script picks it up. See docs/decisions.md."
+}

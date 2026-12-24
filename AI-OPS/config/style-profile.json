@@ -1,0 +1,179 @@
+{
+  "_note": "McKay's editing style in numbers. Changed only through Cutroom Lessons (approved by McKay) or by hand. Every script reads it.",
+  "cut": {
+    "head_pad": 0.15,
+    "tail_pad": 0.15,
+    "merge_gap": 0.25,
+    "conf_min": 0.7,
+    "flag_only": [],
+    "max_pause": 0.42,
+    "auto_repeats": true,
+    "_how_used": "Audio-first cut list: every stretch of kept sound gets head_pad before and tail_pad after, measured from where the sound starts/stops (Silero VAD + level). Pauses up to max_pause stay whole; longer pauses are cut, leaving tail_pad + head_pad. merge_gap is no longer used by cutlist.py.",
+    "mode": "intent",
+    "ai_owns": true
+  },
+  "broll": {
+    "coverage_percent": 80,
+    "min_shot": 5.0,
+    "max_shot": 8.0,
+    "allow_reuse": false,
+    "aroll_min": 1.0,
+    "aroll_max": 2.0,
+    "aroll_target": 1.5,
+    "min_cover_shot": 2.5,
+    "cover_cuts": true,
+    "_rules": "McKay 2026-12-15: about 80% b-roll / 20% A-roll. Rhythm: 5-8 s of b-roll, then 1-2 s of A-roll; never the same thing for long. Every A-roll cut must be hidden (b-roll over it, or a b-roll edge exactly on it). A-roll may stay longer only under a graphic, for his opinions/verdicts, and for setup/unboxing/screencast A-roll.",
+    "mode": "slots"
+  },
+  "graphics": {
+    "per_minute_max": 2
+  },
+  "history": [
+    {
+      "time": "2026-12-15 02:40",
+      "by": "Claude",
+      "key": "cut.head_pad",
+      "old": 0.12,
+      "new": 0.15,
+      "why": "Claude, from McKay's Air Dusters edit vs the AI A-roll cut: his median 0.15 s before / 0.16 s after words, pauses p90 0.24 s, max 0.42 s; he removed 14 repeated first takes the AI kept"
+    },
+    {
+      "time": "2026-12-15 02:40",
+      "by": "Claude",
+      "key": "cut.tail_pad",
+      "old": 0.14,
+      "new": 0.16,
+      "why": "Claude, from McKay's Air Dusters edit vs the AI A-roll cut: his median 0.15 s before / 0.16 s after words, pauses p90 0.24 s, max 0.42 s; he removed 14 repeated first takes the AI kept"
+    },
+    {
+      "time": "2026-12-15 02:40",
+      "by": "Claude",
+      "key": "cut.merge_gap",
+      "old": 0.3,
+      "new": 0.25,
+      "why": "Claude, from McKay's Air Dusters edit vs the AI A-roll cut: his median 0.15 s before / 0.16 s after words, pauses p90 0.24 s, max 0.42 s; he removed 14 repeated first takes the AI kept"
+    },
+    {
+      "time": "2026-12-15 02:40",
+      "by": "Claude",
+      "key": "cut.max_pause",
+      "old": null,
+      "new": 0.42,
+      "why": "Claude, from McKay's Air Dusters edit vs the AI A-roll cut: his median 0.15 s before / 0.16 s after words, pauses p90 0.24 s, max 0.42 s; he removed 14 repeated first takes the AI kept"
+    },
+    {
+      "time": "2026-12-15 02:40",
+      "by": "Claude",
+      "key": "cut.auto_repeats",
+      "old": null,
+      "new": true,
+      "why": "Claude, from McKay's Air Dusters edit vs the AI A-roll cut: his median 0.15 s before / 0.16 s after words, pauses p90 0.24 s, max 0.42 s; he removed 14 repeated first takes the AI kept"
+    },
+    {
+      "time": "2026-12-15 13:05",
+      "by": "McKay",
+      "key": "cut.tail_pad",
+      "old": 0.16,
+      "new": 0.25,
+      "why": "McKay: cuts too close to speech, wants a consistent buffer. Chose 0.15 s before / 0.25 s after."
+    },
+    {
+      "time": "2026-12-15 13:59",
+      "by": "McKay",
+      "key": "cut.tail_pad",
+      "old": 0.25,
+      "new": 0.15,
+      "why": "McKay's Jump Starters edit of AI v5: he trimmed ~0.1 s off most tails, his median 0.14 s after speech (his Dec 11 Rendered edit: 0.14 s too). Head 0.15 s kept (his median 0.15 s)."
+    },
+    {
+      "time": "2026-12-15 14:37",
+      "by": "McKay",
+      "key": "broll.coverage_percent",
+      "old": 85,
+      "new": 80,
+      "why": "McKay after Jump Starters: ~80% b-roll, 5-8 s b-roll then 1-2 s A-roll, b-roll over every cut."
+    },
+    {
+      "time": "2026-12-15 14:37",
+      "by": "McKay",
+      "key": "broll.min_shot",
+      "old": 2.5,
+      "new": 5.0,
+      "why": "McKay after Jump Starters: ~80% b-roll, 5-8 s b-roll then 1-2 s A-roll, b-roll over every cut."
+    },
+    {
+      "time": "2026-12-15 14:37",
+      "by": "McKay",
+      "key": "broll.max_shot",
+      "old": 7.0,
+      "new": 8.0,
+      "why": "McKay after Jump Starters: ~80% b-roll, 5-8 s b-roll then 1-2 s A-roll, b-roll over every cut."
+    },
+    {
+      "time": "2026-12-15 18:58",
+      "by": "McKay",
+      "key": "cut.mode",
+      "old": "rules",
+      "new": "intent",
+      "why": "McKay: let the AI work out what he is trying to say and cut from that; refine later. 'rules' = the old word-list prompt."
+    },
+    {
+      "time": "2026-12-18 17:02",
+      "by": "McKay",
+      "key": "cut.ai_owns",
+      "old": null,
+      "new": true,
+      "why": "McKay: remove scripts that dictate edit decisions. cut.ai_owns: the AI alone decides cuts, checks only leave notes (false = old layered rules). broll.mode slots: script lays out where b-roll goes, AI picks every shot (rhythm = old)."
+    },
+    {
+      "time": "2026-12-18 17:02",
+      "by": "McKay",
+      "key": "broll.mode",
+      "old": null,
+      "new": "slots",
+      "why": "McKay: remove scripts that dictate edit decisions. cut.ai_owns: the AI alone decides cuts, checks only leave notes (false = old layered rules). broll.mode slots: script lays out where b-roll goes, AI picks every shot (rhythm = old)."
+    },
+    {
+      "time": "2026-12-18 17:14",
+      "by": "Claude",
+      "key": "cut.ai_owns",
+      "old": true,
+      "new": false,
+      "why": "Fitpolo test 2026-12-18: with the scripts out, local Qwen kept clear stutters (sure sure, with with), cut single words mid-sentence, and cut both copies of the sponsor disclosure. Back to the layered rules until the cut prompt/examples are fixed."
+    },
+    {
+      "time": "2026-12-18 21:11",
+      "by": "Claude",
+      "key": "cut.ai_owns",
+      "old": false,
+      "new": true,
+      "why": "Test of the rewritten cut prompt with the scripts off (Fitpolo)."
+    },
+    {
+      "time": "2026-12-18 21:29",
+      "by": "Claude",
+      "key": "cut.ai_owns",
+      "old": true,
+      "new": true,
+      "why": "Rewritten cut prompt (Fitpolo, scored on McKay 24 review marks after Claude review): old prompt + scripts 16/24, new prompt + AI decides 19/24, + measured immediate-repeat rule 20/24. Kept on."
+    },
+    {
+      "time": "2026-12-18 22:58",
+      "by": "Muse (audit, approved by McKay)",
+      "key": "cut.flag_only",
+      "old": [
+        "redundancy"
+      ],
+      "new": [],
+      "why": "Stale-layer audit: redundancy is no longer flag-only. With cut.ai_owns on and when_unsure set to cut, keeping redundancy in flag_only contradicted the current cut rules, so the list is now empty."
+    },
+    {
+      "time": "2026-12-18 22:58",
+      "by": "Muse (audit, approved by McKay)",
+      "key": "graphics.per_minute_max",
+      "old": null,
+      "new": 2,
+      "why": "Stale-layer audit: cap graphics at 2 per minute instead of leaving the limit unset (null)."
+    }
+  ]
+}

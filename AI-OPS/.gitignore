@@ -1,0 +1,6 @@
+# Job state and logs are local, not versioned
+jobs/running/*
+jobs/done/*
+jobs/failed/*
+logs/*.log
+__pycache__/

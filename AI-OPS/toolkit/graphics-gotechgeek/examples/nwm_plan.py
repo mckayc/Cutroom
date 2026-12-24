@@ -1,0 +1,31 @@
+import sys,json,shutil; sys.path.insert(0,"/root/nw/gfx"); sys.path.insert(0,"/root/ph/gfx")
+import g
+g.OUT="/root/nw/gfx/cards"; shutil.rmtree(g.OUT,ignore_errors=True)
+from g import *
+from nwillus import *
+SM="transform:translate(34px,24px) scale(.78);transform-origin:0 0"
+for c in ("04-psz","05-drivers","06-openear","08-allday","09-office","17-controls","18-weight","19-foam","20-usb","21-multipoint","23-mic"): g.XF[c]=SM
+t_title("01-title",0.3,5.0,[(96,110,-3,GB,OFF,"nwm ONE",60),(130,205,2,GBL,INK,"OPEN-EAR HEADPHONES",40),(110,285,-1.5,GP,OFF,"DO THEY LEAK?",34,"8px 18px")])
+t_title("02-leaktest",36.3,3.8,[(96,110,-2,GB,OFF,"SOUND LEAK TEST",52)])
+t_volume("03-volume",36.6,53.5,[(0.3,30),(2.3,50),(4.4,65),(5.3,78),(25.1,100)],[(0.8,"NOTHING"),(23.8,"BARELY"),(36.3,"A HINT, NOT THE SONG")])
+s_psz("04-psz",97.0,14.8,swap=7.6)
+s_drivers("05-drivers",123.5,11.5)
+s_openear("06-openear",153.9,11.0)
+t_title("07-alldaytitle",174.0,4.0,[(96,110,-2,GB,OFF,"ALL-DAY TEST",52)])
+s_allday("08-allday",179.8,15.0)
+s_office("09-office",195.0,13.5,icons_at=6.1)
+t_title("10-unbox",209.0,3.5,[(96,110,-2,GB,OFF,"UNBOXING",52)])
+t_callouts("11-tray",216.3,6.3,[dict(tape=(110,70,-2,GB,OFF,"MOLDED PAPER TRAY",34),a=(480,120,650,230,-30),at=0.2)],acol=INK)
+t_title("12-cable",223.2,7.5,[(96,110,-2,GB,OFF,"USB-C TO USB-C · 1.2 M",44),(130,195,1.5,GBL,INK,"CHARGING + WIRED AUDIO",34)])
+t_title("13-grill",268.0,5.0,[(96,110,-2,GB,OFF,"MICRO-PERFORATED STEEL GRILLS",38),(130,190,1.5,GBL,INK,"AIM THE SOUND AT YOUR EAR",30)])
+t_title("14-pairing",275.1,4.0,[(96,110,-2,GB,OFF,"PAIRING",52),(130,195,1.5,GBL,INK,"SHOWS UP AS MBH001",30)])
+t_title("16-app",297.0,4.0,[(96,110,-2,GB,OFF,"nwm CONNECT APP",52)])
+s_controls("17-controls",340.5,15.3,t2=5.4,t3=7.5)
+s_weight("18-weight",381.2,8.5)
+s_foam("19-foam",411.3,9.4)
+s_usb("20-usb",421.0,15.0,far=12.6)
+s_multipoint("21-multipoint",439.9,16.6,(3.3,6.4,9.0,11.5))
+t_title("22-mictest",472.9,4.0,[(96,110,-2,GB,OFF,"MIC TEST",52),(130,195,1.5,GBL,INK,"RECORDED OVER BLUETOOTH",30)])
+s_mic("23-mic",494.2,12.5)
+t_title("24-end",528.0,7.6,[(96,110,-3,GB,OFF,"nwm ONE",60),(130,205,2,GBL,INK,"OPEN-EAR · LOW LEAK",40),(110,285,-1.5,GP,OFF,"20 HRS · 185 G · MULTIPOINT",30,"8px 18px")])
+json.dump(g.CARDS,open("/root/nw/gfx/cards.json","w"),indent=1); print(len(g.CARDS))
